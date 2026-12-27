@@ -1,0 +1,2130 @@
+{% extends "base.html" %}
+
+{% block title %}
+Insights | M2Analytics
+{% endblock %}
+
+{% block description %}
+Explore M2Analytics articles covering artificial intelligence,
+language models, data engineering, cloud infrastructure,
+software engineering and modern computing systems.
+{% endblock %}
+
+{% block metadata %}
+<meta property="og:title" content="Insights | M2Analytics">
+<meta property="og:description" content="Technical dispatches from the hard parts of modern technology.">
+<meta property="og:type" content="website">
+{% endblock %}
+
+{% block body_class %}insights-page{% endblock %}
+
+{% block styles %}
+<link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/insights.css') }}"
+>
+{% endblock %}
+
+{% block content %}
+
+<!-- ======================================================
+     SECTION 01: INSIGHTS HERO
+======================================================= -->
+
+<section
+    class="insights-hero"
+    aria-labelledby="insights-hero-title"
+>
+
+    <div class="insights-hero-background" aria-hidden="true">
+
+        <img
+            src="{{ url_for('static', filename='images/heroes/insights-hero.webp') }}"
+            alt=""
+            width="1774"
+            height="887"
+            fetchpriority="high"
+            decoding="async"
+        >
+
+    </div>
+
+    <div
+        class="insights-hero-overlay"
+        aria-hidden="true"
+    ></div>
+
+    <div class="insights-hero-content container">
+
+        <div class="insights-breadcrumb">
+
+            <a href="{{ url_for('home') }}">
+                Home
+            </a>
+
+            <span aria-hidden="true">/</span>
+
+            <span aria-current="page">
+                Insights
+            </span>
+
+        </div>
+
+        <div class="insights-hero-copy">
+
+            <div class="insights-hero-kicker">
+
+                <span class="hero-kicker-marker"></span>
+
+                THE FIELD JOURNAL
+
+            </div>
+
+            <h1 id="insights-hero-title">
+
+                Dispatches from
+
+                <br>
+
+                <span>the hard parts.</span>
+
+            </h1>
+
+            <p class="insights-hero-description">
+
+                Exploring the systems, ideas and engineering
+                decisions behind modern technology.
+
+                Written for curious minds who want to understand
+                what happens beneath the surface.
+
+            </p>
+
+            <div class="insights-hero-actions">
+
+                <a
+                    href="#article-library"
+                    class="button-primary"
+                >
+
+                    Explore the journal
+
+                    <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M12 5V19M5 12L12 19L19 12"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+
+                </a>
+
+                <a
+                    href="{{ url_for('topics') }}"
+                    class="insights-hero-secondary"
+                >
+
+                    Explore territories
+
+                    <span aria-hidden="true">&nearr;</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div
+            class="insights-hero-annotation"
+            aria-hidden="true"
+        >
+
+            <span class="annotation-line"></span>
+
+            <span class="annotation-label">
+                M2 / FIELD JOURNAL
+            </span>
+
+            <span class="annotation-description">
+                Independent technical exploration
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="insights-hero-bottom container">
+
+        <a
+            href="#journal-overview"
+            class="insights-scroll-indicator"
+        >
+
+            <span class="scroll-indicator-line"></span>
+
+            <span>DESCEND INTO THE JOURNAL</span>
+
+        </a>
+
+        <span class="insights-hero-index">
+            EXPEDITION 02 / INSIGHTS
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SECTION 02: JOURNAL OVERVIEW
+======================================================= -->
+
+<section
+    class="journal-overview"
+    id="journal-overview"
+    aria-labelledby="journal-overview-title"
+>
+
+    <div class="container journal-overview-container">
+
+        <div class="journal-overview-introduction">
+
+            <span class="section-kicker">
+
+                THE COLLECTION
+
+            </span>
+
+            <h2
+                id="journal-overview-title"
+                class="journal-overview-heading"
+            >
+
+                Every question is
+                <br>
+                a new expedition.
+
+            </h2>
+
+            <p class="journal-overview-description">
+
+                Our journal brings together technical explanations,
+                practical comparisons and deeper investigations
+                into the technologies we work with.
+
+                From foundational concepts to production systems,
+                there is always more terrain to explore.
+
+            </p>
+
+        </div>
+
+        <div class="journal-statistics">
+
+            <div class="journal-statistic">
+
+                <span class="statistic-index">
+                    01
+                </span>
+
+                <span class="statistic-value">
+                    {{ total_articles }}
+                </span>
+
+                <span class="statistic-label">
+                    Published dispatches
+                </span>
+
+                <span class="statistic-description">
+                    Technical articles and investigations
+                </span>
+
+            </div>
+
+            <div class="journal-statistic">
+
+                <span class="statistic-index">
+                    02
+                </span>
+
+                <span class="statistic-value">
+                    {{ "%02d" | format(territories | length) }}
+                </span>
+
+                <span class="statistic-label">
+                    Technical territories
+                </span>
+
+                <span class="statistic-description">
+                    Different areas of exploration
+                </span>
+
+            </div>
+
+            <div class="journal-statistic">
+
+                <span class="statistic-index">
+                    03
+                </span>
+
+                <span class="statistic-value">
+                    02
+                </span>
+
+                <span class="statistic-label">
+                    Fellow explorers
+                </span>
+
+                <span class="statistic-description">
+                    Mahimna and Manasi
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SECTION 03: ARTICLE LIBRARY INTRODUCTION
+======================================================= -->
+
+<section
+    class="article-library section-spacing"
+    id="article-library"
+    aria-labelledby="article-library-title"
+>
+
+    <div class="container">
+
+        <div class="library-section-header">
+
+            <div class="library-heading-group">
+
+                <span class="section-kicker">
+
+                    THE DISPATCH ARCHIVE
+
+                </span>
+
+                <h2
+                    id="article-library-title"
+                    class="section-heading"
+                >
+
+                    Find your next expedition.
+
+                </h2>
+
+                <p class="section-description">
+
+                    Browse our complete collection of technical
+                    articles or choose a territory that interests you.
+
+                </p>
+
+            </div>
+
+            <div class="library-archive-label">
+
+                <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 32 32"
+                    fill="none"
+                    aria-hidden="true"
+                >
+
+                    <circle
+                        cx="16"
+                        cy="16"
+                        r="13"
+                        stroke="currentColor"
+                        stroke-width="1.2"
+                    />
+
+                    <path
+                        d="M20 12L18 18L12 20L14 14L20 12Z"
+                        stroke="currentColor"
+                        stroke-width="1.2"
+                        stroke-linejoin="round"
+                    />
+
+                    <path
+                        d="M16 1V5M16 27V31M1 16H5M27 16H31"
+                        stroke="currentColor"
+                        stroke-width="1.2"
+                    />
+
+                </svg>
+
+                <div>
+
+                    <span class="archive-label-title">
+                        FIELD ARCHIVE
+                    </span>
+
+                    <span class="archive-label-description">
+                        Established 2025
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==============================================
+             SEARCH AND FILTER CONTROLS
+        =============================================== -->
+
+        <div
+            class="library-controls"
+            id="library-controls"
+        >
+
+            <form
+                class="library-search-form"
+                id="library-search-form"
+                action="{{ url_for('insights') }}#article-library"
+                method="get"
+                role="search"
+            >
+
+                <label
+                    for="library-search-input"
+                    class="visually-hidden"
+                >
+
+                    Search technical articles
+
+                </label>
+
+                <div class="library-search-wrapper">
+
+                    <svg
+                        class="library-search-icon"
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+
+                        <circle
+                            cx="11"
+                            cy="11"
+                            r="7"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                        />
+
+                        <path
+                            d="M16 16L21 21"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                        />
+
+                    </svg>
+
+                    <input
+                        type="search"
+                        name="q"
+                        id="library-search-input"
+                        class="library-search-input"
+                        value="{{ search_query | default('', true) }}"
+                        placeholder="Search articles, concepts and technologies..."
+                        autocomplete="off"
+                    >
+
+                    {% if selected_topic %}
+
+                        <input
+                            type="hidden"
+                            name="topic"
+                            value="{{ selected_topic }}"
+                        >
+
+                    {% endif %}
+
+                    <button
+                        type="submit"
+                        class="library-search-submit"
+                    >
+
+                        Search
+
+                        <span aria-hidden="true">
+                            &rarr;
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- ==========================================
+                 TERRITORY FILTERS
+            =========================================== -->
+
+            <nav
+                class="territory-filter-navigation"
+                aria-label="Filter articles by territory"
+            >
+
+                <div class="territory-filter-heading">
+
+                    <span class="filter-heading-marker"></span>
+
+                    EXPLORE BY TERRITORY
+
+                </div>
+
+                <div
+                    class="territory-filter-list"
+                    id="territory-filter-list"
+                >
+
+                    <a
+                        href="{{ url_for('insights', q=search_query | default('', true)) }}#article-library"
+                        class="territory-filter{% if not selected_topic %} is-active{% endif %}"
+                        data-territory="all"
+                        {% if not selected_topic %}
+                            aria-current="true"
+                        {% endif %}
+                    >
+
+                        <span class="filter-name">
+                            All territories
+                        </span>
+
+                        <span class="filter-count">
+                            {{ total_articles }}
+                        </span>
+
+                    </a>
+
+                    {% for slug, territory in territories.items() %}
+
+                        <a
+                            href="{{ url_for('insights', topic=slug, q=search_query | default('', true)) }}#article-library"
+                            class="territory-filter{% if selected_topic == slug %} is-active{% endif %}"
+                            data-territory="{{ slug }}"
+                            {% if selected_topic == slug %}
+                                aria-current="true"
+                            {% endif %}
+                        >
+
+                            <span class="filter-name">
+
+                                {{ territory.name }}
+
+                            </span>
+
+                            <span class="filter-count">
+
+                                {{ territory.count | default(0) }}
+
+                            </span>
+
+                        </a>
+
+                    {% endfor %}
+
+                </div>
+
+            </nav>
+
+        </div>
+
+
+        <!-- PART 2 CONTINUES BELOW -->
+
+
+
+        <!-- ==============================================
+             RESULTS TOOLBAR
+        =============================================== -->
+
+        <div
+            class="library-results-toolbar"
+            id="library-results-toolbar"
+        >
+
+            <div
+                class="library-results-information"
+                role="status"
+                aria-live="polite"
+            >
+
+                <span class="results-indicator"></span>
+
+                <p class="library-results-count">
+
+                    <strong id="visible-article-count">
+                        {{ blogs | length }}
+                    </strong>
+
+                    <span>
+                        {% if blogs | length == 1 %}
+                            dispatch found
+                        {% else %}
+                            dispatches found
+                        {% endif %}
+                    </span>
+
+                </p>
+
+                {% if search_query %}
+
+                    <span class="results-search-query">
+
+                        Results for "{{ search_query }}"
+
+                    </span>
+
+                {% endif %}
+
+                {% if selected_topic or search_query %}
+
+                    <a
+                        href="{{ url_for('insights') }}#article-library"
+                        class="clear-library-filters"
+                    >
+
+                        Clear filters
+
+                        <span aria-hidden="true">&times;</span>
+
+                    </a>
+
+                {% endif %}
+
+            </div>
+
+            <div class="library-display-controls">
+
+                <div class="library-sort-control">
+
+                    <label for="library-sort">
+
+                        Sort by
+
+                    </label>
+
+                    <div class="library-sort-wrapper">
+
+                        <select
+                            id="library-sort"
+                            class="library-sort-select"
+                            name="sort"
+                        >
+
+                            <option value="latest">
+                                Latest first
+                            </option>
+
+                            <option value="oldest">
+                                Oldest first
+                            </option>
+
+                            <option value="views">
+                                Most viewed
+                            </option>
+
+                            <option value="reads">
+                                Most read
+                            </option>
+
+                            <option value="shortest">
+                                Shortest read
+                            </option>
+
+                            <option value="longest">
+                                Longest read
+                            </option>
+
+                        </select>
+
+                        <svg
+                            width="14"
+                            height="14"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            aria-hidden="true"
+                        >
+
+                            <path
+                                d="M6 9L12 15L18 9"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+                <div
+                    class="library-view-controls"
+                    role="group"
+                    aria-label="Article display layout"
+                >
+
+                    <button
+                        type="button"
+                        class="library-view-button is-active"
+                        id="grid-view-button"
+                        data-view="grid"
+                        aria-label="Grid view"
+                        aria-pressed="true"
+                        title="Grid view"
+                    >
+
+                        <svg
+                            width="19"
+                            height="19"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            aria-hidden="true"
+                        >
+
+                            <rect
+                                x="3"
+                                y="3"
+                                width="7"
+                                height="7"
+                                rx="1"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                            <rect
+                                x="14"
+                                y="3"
+                                width="7"
+                                height="7"
+                                rx="1"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                            <rect
+                                x="3"
+                                y="14"
+                                width="7"
+                                height="7"
+                                rx="1"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                            <rect
+                                x="14"
+                                y="14"
+                                width="7"
+                                height="7"
+                                rx="1"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                        </svg>
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="library-view-button"
+                        id="list-view-button"
+                        data-view="list"
+                        aria-label="List view"
+                        aria-pressed="false"
+                        title="List view"
+                    >
+
+                        <svg
+                            width="19"
+                            height="19"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            aria-hidden="true"
+                        >
+
+                            <path
+                                d="M8 5H21M8 12H21M8 19H21"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                stroke-linecap="round"
+                            />
+
+                            <rect
+                                x="3"
+                                y="3.5"
+                                width="3"
+                                height="3"
+                                rx="0.5"
+                                fill="currentColor"
+                            />
+
+                            <rect
+                                x="3"
+                                y="10.5"
+                                width="3"
+                                height="3"
+                                rx="0.5"
+                                fill="currentColor"
+                            />
+
+                            <rect
+                                x="3"
+                                y="17.5"
+                                width="3"
+                                height="3"
+                                rx="0.5"
+                                fill="currentColor"
+                            />
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==============================================
+             FEATURED DISPATCHES
+        =============================================== -->
+
+        {% set featured_dispatches = blogs
+            | selectattr('featured')
+            | sort(attribute='featured_order')
+            | list
+        %}
+
+        {% if featured_dispatches and not search_query and not selected_topic %}
+
+            <section
+                class="library-featured-section"
+                id="library-featured-section"
+                aria-labelledby="library-featured-title"
+            >
+
+                <div class="library-featured-header">
+
+                    <div class="library-featured-heading-group">
+
+                        <span class="featured-heading-marker"></span>
+
+                        <h3 id="library-featured-title">
+
+                            Recommended dispatches
+
+                        </h3>
+
+                    </div>
+
+                    <span class="library-featured-caption">
+
+                        SELECTED FROM THE JOURNAL
+
+                    </span>
+
+                </div>
+
+                <div class="library-featured-grid">
+
+                    {% for article in featured_dispatches %}
+
+                        <article
+                            class="library-featured-article{% if loop.first %} featured-primary{% else %} featured-secondary{% endif %}"
+                        >
+
+                            <div class="featured-dispatch-image">
+
+                                {% if article.url %}
+
+                                    <a
+                                        href="{{ article.url }}"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        tabindex="-1"
+                                        aria-hidden="true"
+                                        class="featured-dispatch-image-link"
+                                    >
+
+                                {% endif %}
+
+                                <img
+                                    src="{{ url_for('static', filename=article.image or article.fallback_image) }}"
+                                    alt=""
+                                    width="768"
+                                    height="341"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                {% if article.url %}
+
+                                    </a>
+
+                                {% endif %}
+
+                                <div
+                                    class="featured-dispatch-overlay"
+                                    aria-hidden="true"
+                                ></div>
+
+                                <span class="featured-dispatch-number">
+
+                                    SELECTED / {{ "%02d" | format(loop.index) }}
+
+                                </span>
+
+                                <span class="featured-dispatch-badge">
+
+                                    <svg
+                                        width="14"
+                                        height="14"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        aria-hidden="true"
+                                    >
+
+                                        <path
+                                            d="M12 3L14.8 8.7L21 9.6L16.5 14L17.6 20.2L12 17.2L6.4 20.2L7.5 14L3 9.6L9.2 8.7L12 3Z"
+                                            stroke="currentColor"
+                                            stroke-width="1.5"
+                                            stroke-linejoin="round"
+                                        />
+
+                                    </svg>
+
+                                    EDITORS' PICK
+
+                                </span>
+
+                            </div>
+
+                            <div class="featured-dispatch-content">
+
+                                <span class="featured-dispatch-category">
+
+                                    {{ article.category }}
+
+                                </span>
+
+                                <h4 class="featured-dispatch-title">
+
+                                    {% if article.url %}
+
+                                        <a
+                                            href="{{ article.url }}"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+
+                                            {{ article.title }}
+
+                                        </a>
+
+                                    {% else %}
+
+                                        {{ article.title }}
+
+                                    {% endif %}
+
+                                </h4>
+
+                                {% if article.description %}
+
+                                    <p class="featured-dispatch-description">
+
+                                        {{ article.description }}
+
+                                    </p>
+
+                                {% endif %}
+
+                                <div class="featured-dispatch-footer">
+
+                                    <span class="featured-reading-time">
+
+                                        <svg
+                                            width="16"
+                                            height="16"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            aria-hidden="true"
+                                        >
+
+                                            <circle
+                                                cx="12"
+                                                cy="12"
+                                                r="9"
+                                                stroke="currentColor"
+                                                stroke-width="1.5"
+                                            />
+
+                                            <path
+                                                d="M12 7V12L15 14"
+                                                stroke="currentColor"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+
+                                        </svg>
+
+                                        {{ article.reading_time }} min read
+
+                                    </span>
+
+                                    {% if article.url %}
+
+                                        <a
+                                            href="{{ article.url }}"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="featured-dispatch-read"
+                                            aria-label="Read {{ article.title }} on Medium"
+                                        >
+
+                                            Read dispatch
+
+                                            <span aria-hidden="true">
+                                                &nearr;
+                                            </span>
+
+                                        </a>
+
+                                    {% endif %}
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    {% endfor %}
+
+                </div>
+
+            </section>
+
+        {% endif %}
+
+
+        <!-- ==============================================
+             COMPLETE ARTICLE COLLECTION
+        =============================================== -->
+
+        {% if blogs %}
+
+            <section
+                class="dispatch-collection"
+                id="dispatch-collection"
+                aria-labelledby="dispatch-collection-title"
+            >
+
+                <div class="dispatch-collection-header">
+
+                    <div class="dispatch-collection-heading">
+
+                        <span class="collection-heading-marker"></span>
+
+                        <h3 id="dispatch-collection-title">
+
+                            {% if selected_topic or search_query %}
+
+                                Matching dispatches
+
+                            {% else %}
+
+                                All dispatches
+
+                            {% endif %}
+
+                        </h3>
+
+                    </div>
+
+                    <span class="dispatch-collection-caption">
+
+                        THE COMPLETE FIELD ARCHIVE
+
+                    </span>
+
+                </div>
+
+                <div
+                    class="dispatch-grid"
+                    id="dispatch-grid"
+                    data-layout="grid"
+                >
+
+                    {% for article in blogs %}
+
+                        <article
+                            class="library-article"
+                            data-article-id="{{ article.id }}"
+                            data-slug="{{ article.slug }}"
+                            data-title="{{ article.title }}"
+                            data-category="{{ article.category }}"
+                            data-date="{{ article.published_date }}"
+                            data-views="{{ article.views | default(0, true) }}"
+                            data-reads="{{ article.reads | default(0, true) }}"
+                            data-reading-time="{{ article.reading_time | default(0, true) }}"
+                            data-featured="{{ 'true' if article.featured else 'false' }}"
+                        >
+
+                            <!-- ARTICLE COVER -->
+
+                            <div class="library-article-image">
+
+                                {% if article.url %}
+
+                                    <a
+                                        href="{{ article.url }}"
+                                        class="library-article-image-link"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        tabindex="-1"
+                                        aria-hidden="true"
+                                    >
+
+                                {% endif %}
+
+                                <img
+                                    src="{{ url_for('static', filename=article.image or article.fallback_image) }}"
+                                    alt=""
+                                    width="768"
+                                    height="341"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                                {% if article.url %}
+
+                                    </a>
+
+                                {% endif %}
+
+                                <div
+                                    class="library-article-image-overlay"
+                                    aria-hidden="true"
+                                ></div>
+
+                                <span class="library-article-index">
+
+                                    M2 / {{ "%03d" | format(article.id) }}
+
+                                </span>
+
+                                {% if article.featured %}
+
+                                    <span class="library-article-featured">
+
+                                        <span></span>
+
+                                        FEATURED
+
+                                    </span>
+
+                                {% endif %}
+
+                            </div>
+
+
+                            <!-- ARTICLE CONTENT -->
+
+                            <div class="library-article-content">
+
+                                <div class="library-article-category">
+
+                                    <span class="article-category-marker"></span>
+
+                                    {{ article.category }}
+
+                                </div>
+
+                                <div class="library-article-metadata">
+
+                                    <time
+                                        class="library-article-date"
+                                        datetime="{{ article.published_date }}"
+                                    >
+
+                                        {{ article.published_date }}
+
+                                    </time>
+
+                                    <span
+                                        class="article-metadata-separator"
+                                        aria-hidden="true"
+                                    ></span>
+
+                                    <span class="library-article-reading-time">
+
+                                        {{ article.reading_time }} min read
+
+                                    </span>
+
+                                </div>
+
+                                <h4 class="library-article-title">
+
+                                    {% if article.url %}
+
+                                        <a
+                                            href="{{ article.url }}"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+
+                                            {{ article.title }}
+
+                                        </a>
+
+                                    {% else %}
+
+                                        {{ article.title }}
+
+                                    {% endif %}
+
+                                </h4>
+
+                                {% if article.description %}
+
+                                    <p class="library-article-description">
+
+                                        {{ article.description }}
+
+                                    </p>
+
+                                {% endif %}
+
+
+                                <!-- ARTICLE TAGS -->
+
+                                {% if article.tags %}
+
+                                    <div
+                                        class="library-article-tags"
+                                        aria-label="Article tags"
+                                    >
+
+                                        {% for tag in article.tags[:3] %}
+
+                                            <span class="library-article-tag">
+
+                                                {{ tag }}
+
+                                            </span>
+
+                                        {% endfor %}
+
+                                    </div>
+
+                                {% endif %}
+
+
+                                <!-- ARTICLE FOOTER -->
+
+                                <div class="library-article-footer">
+
+                                    <div class="library-article-statistics">
+
+                                        <span
+                                            class="article-statistic"
+                                            title="Recorded Medium views"
+                                        >
+
+                                            <svg
+                                                width="16"
+                                                height="16"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                aria-hidden="true"
+                                            >
+
+                                                <path
+                                                    d="M2 12C2 12 5.6 5 12 5C18.4 5 22 12 22 12C22 12 18.4 19 12 19C5.6 19 2 12 2 12Z"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.5"
+                                                    stroke-linejoin="round"
+                                                />
+
+                                                <circle
+                                                    cx="12"
+                                                    cy="12"
+                                                    r="3"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.5"
+                                                />
+
+                                            </svg>
+
+                                            <span>
+
+                                                {{ article.statistics_display.views
+                                                    if article.statistics_display
+                                                    else article.views }}
+
+                                                views
+
+                                            </span>
+
+                                        </span>
+
+                                        <span
+                                            class="article-statistic"
+                                            title="Recorded Medium reads"
+                                        >
+
+                                            <svg
+                                                width="16"
+                                                height="16"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                aria-hidden="true"
+                                            >
+
+                                                <path
+                                                    d="M12 6C9 3.8 5.5 3.5 2 5V19C5.5 17.5 9 17.8 12 20C15 17.8 18.5 17.5 22 19V5C18.5 3.5 15 3.8 12 6Z"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.5"
+                                                    stroke-linejoin="round"
+                                                />
+
+                                                <path
+                                                    d="M12 6V20"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.5"
+                                                />
+
+                                            </svg>
+
+                                            <span>
+
+                                                {{ article.statistics_display.reads
+                                                    if article.statistics_display
+                                                    else article.reads }}
+
+                                                reads
+
+                                            </span>
+
+                                        </span>
+
+                                    </div>
+
+                                    {% if article.url %}
+
+                                        <a
+                                            href="{{ article.url }}"
+                                            class="library-article-read-link"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            aria-label="Read {{ article.title }} on Medium"
+                                        >
+
+                                            <span class="article-read-label">
+                                                Read
+                                            </span>
+
+                                            <svg
+                                                width="19"
+                                                height="19"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                aria-hidden="true"
+                                            >
+
+                                                <path
+                                                    d="M6 18L18 6M6 6H18V18"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.7"
+                                                    stroke-linecap="round"
+                                                    stroke-linejoin="round"
+                                                />
+
+                                            </svg>
+
+                                        </a>
+
+                                    {% else %}
+
+                                        <span
+                                            class="article-link-pending"
+                                            title="Individual article URL has not been added yet"
+                                        >
+
+                                            Link pending
+
+                                        </span>
+
+                                    {% endif %}
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    {% endfor %}
+
+                </div>
+
+
+                <!-- PART 3 CONTINUES BELOW -->
+
+
+
+                <!-- ======================================
+                     ARTICLE PAGINATION
+                ======================================= -->
+
+                <div
+                    class="library-pagination"
+                    id="library-pagination"
+                    hidden
+                >
+
+                    <div
+                        class="pagination-summary"
+                        id="pagination-summary"
+                        aria-live="polite"
+                    >
+
+                        Showing
+
+                        <strong id="pagination-start">
+                            1
+                        </strong>
+
+                        to
+
+                        <strong id="pagination-end">
+                            {{ blogs | length }}
+                        </strong>
+
+                        of
+
+                        <strong id="pagination-total">
+                            {{ blogs | length }}
+                        </strong>
+
+                        dispatches
+
+                    </div>
+
+                    <nav
+                        class="pagination-navigation"
+                        aria-label="Article pagination"
+                    >
+
+                        <button
+                            type="button"
+                            class="pagination-direction pagination-previous"
+                            id="pagination-previous"
+                            aria-label="Previous page"
+                            disabled
+                        >
+
+                            <svg
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                aria-hidden="true"
+                            >
+
+                                <path
+                                    d="M19 12H5M12 19L5 12L12 5"
+                                    stroke="currentColor"
+                                    stroke-width="1.7"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+
+                            </svg>
+
+                            <span>
+                                Previous
+                            </span>
+
+                        </button>
+
+                        <div
+                            class="pagination-numbers"
+                            id="pagination-numbers"
+                        >
+
+                            <button
+                                type="button"
+                                class="pagination-number is-active"
+                                data-page="1"
+                                aria-current="page"
+                                aria-label="Page 1"
+                            >
+
+                                1
+
+                            </button>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="pagination-direction pagination-next"
+                            id="pagination-next"
+                            aria-label="Next page"
+                            disabled
+                        >
+
+                            <span>
+                                Next
+                            </span>
+
+                            <svg
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                aria-hidden="true"
+                            >
+
+                                <path
+                                    d="M5 12H19M12 5L19 12L12 19"
+                                    stroke="currentColor"
+                                    stroke-width="1.7"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+
+                            </svg>
+
+                        </button>
+
+                    </nav>
+
+                    <div class="pagination-page-size">
+
+                        <label for="articles-per-page">
+
+                            Show
+
+                        </label>
+
+                        <div class="page-size-select-wrapper">
+
+                            <select
+                                id="articles-per-page"
+                                class="page-size-select"
+                                aria-label="Articles per page"
+                            >
+
+                                <option value="9">
+                                    9
+                                </option>
+
+                                <option value="12" selected>
+                                    12
+                                </option>
+
+                                <option value="24">
+                                    24
+                                </option>
+
+                                <option value="all">
+                                    All
+                                </option>
+
+                            </select>
+
+                            <svg
+                                width="14"
+                                height="14"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                aria-hidden="true"
+                            >
+
+                                <path
+                                    d="M6 9L12 15L18 9"
+                                    stroke="currentColor"
+                                    stroke-width="1.7"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+
+                            </svg>
+
+                        </div>
+
+                        <span>
+                            per page
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        {% else %}
+
+
+            <!-- ==========================================
+                 EMPTY SEARCH STATE
+            =========================================== -->
+
+            <div
+                class="library-empty-state"
+                id="library-empty-state"
+            >
+
+                <div
+                    class="empty-state-illustration"
+                    aria-hidden="true"
+                >
+
+                    <svg
+                        width="180"
+                        height="150"
+                        viewBox="0 0 180 150"
+                        fill="none"
+                    >
+
+                        <circle
+                            cx="90"
+                            cy="72"
+                            r="58"
+                            stroke="currentColor"
+                            stroke-width="1"
+                            stroke-dasharray="4 6"
+                            opacity=".35"
+                        />
+
+                        <circle
+                            cx="90"
+                            cy="72"
+                            r="43"
+                            stroke="currentColor"
+                            stroke-width="1"
+                            opacity=".25"
+                        />
+
+                        <path
+                            d="M17 112L54 58L78 88L111 30L163 112"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+
+                        <path
+                            d="M40 112L65 82L78 88"
+                            stroke="currentColor"
+                            stroke-width="1"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            opacity=".5"
+                        />
+
+                        <path
+                            d="M111 30V13"
+                            stroke="#D66B35"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                        />
+
+                        <path
+                            d="M111 13H136L128 21L111 21"
+                            fill="#D66B35"
+                        />
+
+                        <path
+                            d="M17 124H163"
+                            stroke="currentColor"
+                            stroke-width="1"
+                            stroke-dasharray="3 5"
+                            opacity=".35"
+                        />
+
+                    </svg>
+
+                </div>
+
+                <span class="empty-state-kicker">
+
+                    UNEXPLORED TERRAIN
+
+                </span>
+
+                <h3 class="empty-state-heading">
+
+                    No dispatches found.
+
+                </h3>
+
+                {% if search_query %}
+
+                    <p class="empty-state-description">
+
+                        We couldn't find any articles matching
+
+                        <strong>
+                            "{{ search_query }}"
+                        </strong>
+
+                        {% if selected_topic %}
+
+                            within the selected territory.
+
+                        {% else %}
+
+                            in our journal.
+
+                        {% endif %}
+
+                        Try a different keyword or explore
+                        another technical territory.
+
+                    </p>
+
+                {% else %}
+
+                    <p class="empty-state-description">
+
+                        There are no published dispatches
+                        matching your current selection.
+
+                        Explore another territory or return
+                        to the complete journal.
+
+                    </p>
+
+                {% endif %}
+
+                <div class="empty-state-actions">
+
+                    <a
+                        href="{{ url_for('insights') }}#article-library"
+                        class="button-primary"
+                    >
+
+                        Explore all dispatches
+
+                        <span aria-hidden="true">
+                            &rarr;
+                        </span>
+
+                    </a>
+
+                    <a
+                        href="{{ url_for('topics') }}"
+                        class="empty-state-secondary"
+                    >
+
+                        Browse territories
+
+                        <span aria-hidden="true">
+                            &nearr;
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        {% endif %}
+
+
+        <!-- ==============================================
+             ARCHIVE INFORMATION
+        =============================================== -->
+
+        <div class="library-archive-note">
+
+            <div class="archive-note-icon">
+
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                >
+
+                    <circle
+                        cx="12"
+                        cy="12"
+                        r="9"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                    />
+
+                    <path
+                        d="M12 11V16"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                    />
+
+                    <circle
+                        cx="12"
+                        cy="7.5"
+                        r=".9"
+                        fill="currentColor"
+                    />
+
+                </svg>
+
+            </div>
+
+            <div class="archive-note-content">
+
+                <p>
+
+                    Our articles are originally published on Medium.
+                    Views and reads represent recorded publication
+                    statistics and are not updated in real time.
+
+                </p>
+
+                <a
+                    href="https://medium.com/@m2analytics1117"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="archive-medium-link"
+                >
+
+                    Visit our Medium publication
+
+                    <span aria-hidden="true">
+                        &nearr;
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SECTION 04: EXPLORE THE TERRITORIES
+======================================================= -->
+
+<section
+    class="insights-territories-section"
+    aria-labelledby="insights-territories-title"
+>
+
+    <div class="insights-territories-container container">
+
+        <div class="insights-territories-introduction">
+
+            <span class="section-kicker">
+
+                CHOOSE YOUR DIRECTION
+
+            </span>
+
+            <h2
+                class="section-heading"
+                id="insights-territories-title"
+            >
+
+                Different terrain.
+                <br>
+                The same curiosity.
+
+            </h2>
+
+            <p class="section-description">
+
+                Every technical territory brings its own
+                questions, challenges and discoveries.
+
+                Explore the subjects that interest you
+                and find related dispatches along the way.
+
+            </p>
+
+            <a
+                href="{{ url_for('topics') }}"
+                class="button-secondary"
+            >
+
+                View the territory map
+
+                <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                >
+
+                    <path
+                        d="M5 12H19M12 5L19 12L12 19"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    />
+
+                </svg>
+
+            </a>
+
+        </div>
+
+        <div class="insights-territories-list">
+
+            {% for slug, territory in territories.items() %}
+
+                <a
+                    href="{{ url_for('territory', slug=slug) }}"
+                    class="insights-territory-row"
+                >
+
+                    <span class="insights-territory-number">
+
+                        {{ "%02d" | format(loop.index) }}
+
+                    </span>
+
+                    <div class="insights-territory-image">
+
+                        <img
+                            src="{{ url_for('static', filename='images/territories/' ~ territory.image) }}"
+                            alt=""
+                            width="768"
+                            height="341"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
+                    <div class="insights-territory-details">
+
+                        <h3>
+
+                            {{ territory.name }}
+
+                        </h3>
+
+                        <span class="insights-territory-count">
+
+                            {{ territory.count | default(0) }}
+
+                            {% if territory.count == 1 %}
+
+                                dispatch
+
+                            {% else %}
+
+                                dispatches
+
+                            {% endif %}
+
+                        </span>
+
+                    </div>
+
+                    <span
+                        class="insights-territory-arrow"
+                        aria-hidden="true"
+                    >
+
+                        &nearr;
+
+                    </span>
+
+                </a>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SECTION 05: JOURNAL CLOSING
+======================================================= -->
+
+<section
+    class="journal-closing-section"
+    aria-labelledby="journal-closing-title"
+>
+
+    <div
+        class="journal-closing-landscape"
+        aria-hidden="true"
+    >
+
+        <img
+            src="{{ url_for('static', filename='images/landscapes/light-panorama.webp') }}"
+            alt=""
+            width="1254"
+            height="418"
+            loading="lazy"
+            decoding="async"
+        >
+
+    </div>
+
+    <div
+        class="journal-closing-overlay"
+        aria-hidden="true"
+    ></div>
+
+    <div class="journal-closing-content container">
+
+        <div
+            class="journal-closing-symbol"
+            aria-hidden="true"
+        >
+
+            <svg
+                width="84"
+                height="58"
+                viewBox="0 0 84 58"
+                fill="none"
+            >
+
+                <path
+                    d="M4 51L24 15L42 39L58 6L80 51"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                />
+
+                <path
+                    d="M58 6V1H73L68 6H58"
+                    fill="#D66B35"
+                    stroke="#D66B35"
+                    stroke-width="1"
+                />
+
+            </svg>
+
+        </div>
+
+        <span class="journal-closing-kicker">
+
+            THE EXPEDITION CONTINUES
+
+        </span>
+
+        <h2 id="journal-closing-title">
+
+            There is always
+            <br>
+            more to understand.
+
+        </h2>
+
+        <p class="journal-closing-description">
+
+            Follow M2Analytics for new technical articles,
+            practical explanations and investigations
+            into the systems shaping modern technology.
+
+        </p>
+
+        <div class="journal-closing-actions">
+
+            <a
+                href="https://medium.com/@m2analytics1117"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button-primary"
+            >
+
+                Follow our journal
+
+                <span aria-hidden="true">
+                    &nearr;
+                </span>
+
+            </a>
+
+            <a
+                href="{{ url_for('about') }}"
+                class="journal-closing-secondary"
+            >
+
+                Meet the explorers
+
+                <span aria-hidden="true">
+                    &rarr;
+                </span>
+
+            </a>
+
+        </div>
+
+        <span class="journal-closing-signature">
+
+            M2ANALYTICS / NOTES FROM THE HARD PARTS
+
+        </span>
+
+    </div>
+
+</section>
+
+
+{% endblock %}
+
+
+<!-- ======================================================
+     PAGE-SPECIFIC JAVASCRIPT
+======================================================= -->
+
+{% block scripts %}
+
+<script
+    src="{{ url_for('static', filename='js/insights.js') }}"
+    defer
+></script>
+
+{% endblock %}
+

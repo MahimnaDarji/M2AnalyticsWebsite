@@ -1,0 +1,1433 @@
+[
+    {
+        "id": 1,
+        "title": "Amazon Ergo Takes on the Leading LLMs",
+        "slug": "amazon-ergo-takes-on-the-leading-llms",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-12-10",
+        "reading_time": 8,
+        "presentations": 49,
+        "views": 11,
+        "reads": 1,
+        "statistics_display": {
+            "presentations": "49",
+            "views": "11",
+            "reads": "1"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 2,
+        "title": "Inside GPT-6 Astra: The New Reasoning Concepts Behind Its Leap in Capability",
+        "slug": "inside-gpt-6-astra-the-new-reasoning-concepts-behind-its-leap-in-capability",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-11-05",
+        "reading_time": 14,
+        "presentations": 54,
+        "views": 6,
+        "reads": 0,
+        "statistics_display": {
+            "presentations": "54",
+            "views": "6",
+            "reads": "0"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 3,
+        "title": "Prompt Caching Saves Less Money Than You Expect in Production",
+        "slug": "prompt-caching-saves-less-money-than-you-expect-in-production",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-10-28",
+        "reading_time": 10,
+        "presentations": 59,
+        "views": 35,
+        "reads": 10,
+        "statistics_display": {
+            "presentations": "59",
+            "views": "35",
+            "reads": "10"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 4,
+        "title": "Why Multi-Agent Systems Are Hard to Debug",
+        "slug": "why-multi-agent-systems-are-hard-to-debug",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-10-08",
+        "reading_time": 8,
+        "presentations": 69,
+        "views": 15,
+        "reads": 2,
+        "statistics_display": {
+            "presentations": "69",
+            "views": "15",
+            "reads": "2"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 5,
+        "title": "Guardrails, Guidance and Outlines: How to control LLM Behavior Without Retraining",
+        "slug": "guardrails-guidance-and-outlines-how-to-control-llm-behavior-without-retraining",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-09-17",
+        "reading_time": 9,
+        "presentations": 69,
+        "views": 22,
+        "reads": 5,
+        "statistics_display": {
+            "presentations": "69",
+            "views": "22",
+            "reads": "5"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 6,
+        "title": "On-Device AI: When Intelligence Stops Living Only in the Cloud",
+        "slug": "on-device-ai-when-intelligence-stops-living-only-in-the-cloud",
+        "description": "",
+        "category": "AI Infrastructure, Hardware & Industry",
+        "published_date": "2026-09-09",
+        "reading_time": 13,
+        "presentations": 89,
+        "views": 26,
+        "reads": 7,
+        "statistics_display": {
+            "presentations": "89",
+            "views": "26",
+            "reads": "7"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/ai-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 7,
+        "title": "Tabular Foundation Models: Is This the Foundation Model Moment for Structured Data?",
+        "slug": "tabular-foundation-models-is-this-the-foundation-model-moment-for-structured-data",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2026-08-27",
+        "reading_time": 11,
+        "presentations": 73,
+        "views": 38,
+        "reads": 10,
+        "statistics_display": {
+            "presentations": "73",
+            "views": "38",
+            "reads": "10"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 8,
+        "title": "LangChain vs LangGraph vs LangSmith vs LangFlow: What Actually Happens After Your First Prototype?",
+        "slug": "langchain-vs-langgraph-vs-langsmith-vs-langflow-what-actually-happens-after-your-first-prototype",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-08-05",
+        "reading_time": 9,
+        "presentations": 257,
+        "views": 78,
+        "reads": 23,
+        "statistics_display": {
+            "presentations": "257",
+            "views": "78",
+            "reads": "23"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 9,
+        "title": "Active Learning vs Semi-Supervised Learning vs Weak Supervision",
+        "slug": "active-learning-vs-semi-supervised-learning-vs-weak-supervision",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2026-07-28",
+        "reading_time": 13,
+        "presentations": 83,
+        "views": 20,
+        "reads": 4,
+        "statistics_display": {
+            "presentations": "83",
+            "views": "20",
+            "reads": "4"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 10,
+        "title": "Active Learning Explained: How AI Decides What Humans Should Label",
+        "slug": "active-learning-explained-how-ai-decides-what-humans-should-label",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2026-07-15",
+        "reading_time": 13,
+        "presentations": 89,
+        "views": 37,
+        "reads": 6,
+        "statistics_display": {
+            "presentations": "89",
+            "views": "37",
+            "reads": "6"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 11,
+        "title": "How AI Learns with Less Labeled Data",
+        "slug": "how-ai-learns-with-less-labeled-data",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2026-07-01",
+        "reading_time": 10,
+        "presentations": 91,
+        "views": 33,
+        "reads": 9,
+        "statistics_display": {
+            "presentations": "91",
+            "views": "33",
+            "reads": "9"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 12,
+        "title": "Most AI Observability Dashboards Miss the Actual Problem",
+        "slug": "most-ai-observability-dashboards-miss-the-actual-problem",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-06-23",
+        "reading_time": 7,
+        "presentations": 220,
+        "views": 17,
+        "reads": 5,
+        "statistics_display": {
+            "presentations": "220",
+            "views": "17",
+            "reads": "5"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 13,
+        "title": "Why Most RAG Systems Slow Down After the First 3 Months",
+        "slug": "why-most-rag-systems-slow-down-after-the-first-3-months",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-06-11",
+        "reading_time": 7,
+        "presentations": 164,
+        "views": 25,
+        "reads": 8,
+        "statistics_display": {
+            "presentations": "164",
+            "views": "25",
+            "reads": "8"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 14,
+        "title": "What Happens When Your Embedding Model Changes Mid Production",
+        "slug": "what-happens-when-your-embedding-model-changes-mid-production",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-06-03",
+        "reading_time": 8,
+        "presentations": 128,
+        "views": 38,
+        "reads": 10,
+        "statistics_display": {
+            "presentations": "128",
+            "views": "38",
+            "reads": "10"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 15,
+        "title": "Why Enterprise AI Demos Collapse Under Real User Traffic",
+        "slug": "why-enterprise-ai-demos-collapse-under-real-user-traffic",
+        "description": "",
+        "category": "AI Infrastructure, Hardware & Industry",
+        "published_date": "2026-05-27",
+        "reading_time": 12,
+        "presentations": 123,
+        "views": 22,
+        "reads": 6,
+        "statistics_display": {
+            "presentations": "123",
+            "views": "22",
+            "reads": "6"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/ai-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 16,
+        "title": "A Day in the Life of a Failed API Request",
+        "slug": "a-day-in-the-life-of-a-failed-api-request",
+        "description": "",
+        "category": "Software Engineering & Developer Tools",
+        "published_date": "2026-05-20",
+        "reading_time": 9,
+        "presentations": 94,
+        "views": 25,
+        "reads": 2,
+        "statistics_display": {
+            "presentations": "94",
+            "views": "25",
+            "reads": "2"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/software-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 17,
+        "title": "Why Adding More Context Makes LLMs Less Reliable",
+        "slug": "why-adding-more-context-makes-llms-less-reliable",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-05-06",
+        "reading_time": 10,
+        "presentations": 85,
+        "views": 44,
+        "reads": 14,
+        "statistics_display": {
+            "presentations": "85",
+            "views": "44",
+            "reads": "14"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 18,
+        "title": "Are AI Tools Replacing Developers, or Just Changing the Job?",
+        "slug": "are-ai-tools-replacing-developers-or-just-changing-the-job",
+        "description": "",
+        "category": "Software Engineering & Developer Tools",
+        "published_date": "2026-04-29",
+        "reading_time": 7,
+        "presentations": 65,
+        "views": 29,
+        "reads": 6,
+        "statistics_display": {
+            "presentations": "65",
+            "views": "29",
+            "reads": "6"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/software-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 19,
+        "title": "Glue vs. EMR: What ‘Serverless’ Doesn’t Tell You About Spark",
+        "slug": "glue-vs-emr-what-serverless-doesnt-tell-you-about-spark",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2026-04-22",
+        "reading_time": 11,
+        "presentations": 72,
+        "views": 25,
+        "reads": 8,
+        "statistics_display": {
+            "presentations": "72",
+            "views": "25",
+            "reads": "8"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 20,
+        "title": "Why dbt Tests Fail in Production and How to Design for Data Quality from Day One",
+        "slug": "why-dbt-tests-fail-in-production-and-how-to-design-for-data-quality-from-day-one",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2026-04-15",
+        "reading_time": 10,
+        "presentations": 98,
+        "views": 54,
+        "reads": 14,
+        "statistics_display": {
+            "presentations": "98",
+            "views": "54",
+            "reads": "14"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 21,
+        "title": "Why GPU Utilization Is the Hardest Problem in AI Systems",
+        "slug": "why-gpu-utilization-is-the-hardest-problem-in-ai-systems",
+        "description": "",
+        "category": "AI Infrastructure, Hardware & Industry",
+        "published_date": "2026-04-08",
+        "reading_time": 6,
+        "presentations": 147,
+        "views": 109,
+        "reads": 19,
+        "statistics_display": {
+            "presentations": "147",
+            "views": "109",
+            "reads": "19"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/ai-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 22,
+        "title": "Why Your AI Agent Needs State Management More Than Better Prompts",
+        "slug": "why-your-ai-agent-needs-state-management-more-than-better-prompts",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-03-30",
+        "reading_time": 12,
+        "presentations": 117,
+        "views": 47,
+        "reads": 15,
+        "statistics_display": {
+            "presentations": "117",
+            "views": "47",
+            "reads": "15"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 23,
+        "title": "Why “Infinite Scaling” Is the Most Dangerous Lie in AWS Lambda",
+        "slug": "why-infinite-scaling-is-the-most-dangerous-lie-in-aws-lambda",
+        "description": "",
+        "category": "Cloud & Infrastructure",
+        "published_date": "2026-03-18",
+        "reading_time": 11,
+        "presentations": 229,
+        "views": 39,
+        "reads": 13,
+        "statistics_display": {
+            "presentations": "229",
+            "views": "39",
+            "reads": "13"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/cloud-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 24,
+        "title": "AWS IAM Explained: Why Permissions Become So Hard to Debug at Scale",
+        "slug": "aws-iam-explained-why-permissions-become-so-hard-to-debug-at-scale",
+        "description": "",
+        "category": "Cloud & Infrastructure",
+        "published_date": "2026-03-11",
+        "reading_time": 6,
+        "presentations": 50000,
+        "views": 163,
+        "reads": 36,
+        "statistics_display": {
+            "presentations": "50K",
+            "views": "163",
+            "reads": "36"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/cloud-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 25,
+        "title": "LangGraph vs Airflow: Key Differences, Use Cases, and When to Use Each",
+        "slug": "langgraph-vs-airflow-key-differences-use-cases-and-when-to-use-each",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2026-03-03",
+        "reading_time": 11,
+        "presentations": 142,
+        "views": 355,
+        "reads": 100,
+        "statistics_display": {
+            "presentations": "142",
+            "views": "355",
+            "reads": "100"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 26,
+        "title": "Why LangChain Apps Break in Production",
+        "slug": "why-langchain-apps-break-in-production",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-02-25",
+        "reading_time": 11,
+        "presentations": 453,
+        "views": 157,
+        "reads": 38,
+        "statistics_display": {
+            "presentations": "453",
+            "views": "157",
+            "reads": "38"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 27,
+        "title": "FinOps for Data Engineers: How Cloud Data Costs Really Work",
+        "slug": "finops-for-data-engineers-how-cloud-data-costs-really-work",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2026-02-18",
+        "reading_time": 9,
+        "presentations": 566,
+        "views": 61,
+        "reads": 9,
+        "statistics_display": {
+            "presentations": "566",
+            "views": "61",
+            "reads": "9"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 28,
+        "title": "Why Recursive Language Models Matter for RAG and Large Context Systems",
+        "slug": "why-recursive-language-models-matter-for-rag-and-large-context-systems",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-02-03",
+        "reading_time": 9,
+        "presentations": 146,
+        "views": 226,
+        "reads": 68,
+        "statistics_display": {
+            "presentations": "146",
+            "views": "226",
+            "reads": "68"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 29,
+        "title": "Understanding AI Ethics Risks and Real World Failures",
+        "slug": "understanding-ai-ethics-risks-and-real-world-failures",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2026-01-28",
+        "reading_time": 9,
+        "presentations": 200,
+        "views": 18,
+        "reads": 6,
+        "statistics_display": {
+            "presentations": "200",
+            "views": "18",
+            "reads": "6"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 30,
+        "title": "Understanding Prompt Engineering: Nine Techniques and When to Use Them",
+        "slug": "understanding-prompt-engineering-nine-techniques-and-when-to-use-them",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2026-01-20",
+        "reading_time": 7,
+        "presentations": 135,
+        "views": 115,
+        "reads": 38,
+        "statistics_display": {
+            "presentations": "135",
+            "views": "115",
+            "reads": "38"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 31,
+        "title": "Understanding Failure Behavior in Modern Distributed Systems",
+        "slug": "understanding-failure-behavior-in-modern-distributed-systems",
+        "description": "",
+        "category": "Cloud & Infrastructure",
+        "published_date": "2026-01-08",
+        "reading_time": 10,
+        "presentations": 198,
+        "views": 46,
+        "reads": 14,
+        "statistics_display": {
+            "presentations": "198",
+            "views": "46",
+            "reads": "14"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/cloud-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 32,
+        "title": "A Beginner’s Roadmap to Understanding Modern Computing Systems",
+        "slug": "a-beginners-roadmap-to-understanding-modern-computing-systems",
+        "description": "",
+        "category": "Cloud & Infrastructure",
+        "published_date": "2025-12-18",
+        "reading_time": 16,
+        "presentations": 130,
+        "views": 67,
+        "reads": 11,
+        "statistics_display": {
+            "presentations": "130",
+            "views": "67",
+            "reads": "11"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/cloud-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 33,
+        "title": "Wafer Scale Computing: The Giant Chip Built for Modern Workloads",
+        "slug": "wafer-scale-computing-the-giant-chip-built-for-modern-workloads",
+        "description": "",
+        "category": "AI Infrastructure, Hardware & Industry",
+        "published_date": "2025-12-04",
+        "reading_time": 7,
+        "presentations": 178,
+        "views": 96,
+        "reads": 29,
+        "statistics_display": {
+            "presentations": "178",
+            "views": "96",
+            "reads": "29"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/ai-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 34,
+        "title": "OpenAI Apps SDK Explained: How Developers Can Build Apps Inside ChatGPT",
+        "slug": "openai-apps-sdk-explained-how-developers-can-build-apps-inside-chatgpt",
+        "description": "",
+        "category": "Software Engineering & Developer Tools",
+        "published_date": "2025-11-05",
+        "reading_time": 7,
+        "presentations": 144,
+        "views": 140,
+        "reads": 35,
+        "statistics_display": {
+            "presentations": "144",
+            "views": "140",
+            "reads": "35"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/software-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 35,
+        "title": "DSPy vs Prompt Engineering: A New Way to Program Language Models",
+        "slug": "dspy-vs-prompt-engineering-a-new-way-to-program-language-models",
+        "description": "A closer look at programming language model behaviour through systematic optimization rather than manual prompt adjustments.",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2025-10-22",
+        "reading_time": 8,
+        "presentations": 263,
+        "views": 880,
+        "reads": 99,
+        "statistics_display": {
+            "presentations": "263",
+            "views": "880",
+            "reads": "99"
+        },
+        "url": "https://medium.com/ai-in-plain-english/dspy-vs-prompt-engineering-a-new-way-to-program-language-models-397bfb82e984",
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": true,
+        "featured_order": 3,
+        "tags": []
+    },
+    {
+        "id": 36,
+        "title": "LangChain vs LangGraph vs LangSmith vs LangFlow: Understanding through a Realtime Project",
+        "slug": "langchain-vs-langgraph-vs-langsmith-vs-langflow-understanding-through-a-realtime-project",
+        "description": "Understanding how four closely related frameworks approach application development, orchestration, observability and visual workflows.",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2025-10-15",
+        "reading_time": 7,
+        "presentations": 1500,
+        "views": 2100,
+        "reads": 846,
+        "statistics_display": {
+            "presentations": "1.5K",
+            "views": "2.1K",
+            "reads": "846"
+        },
+        "url": "https://medium.com/aws-in-plain-english/langchain-vs-langgraph-vs-langsmith-vs-langflow-understanding-through-a-realtime-project-2c3efd1606e7",
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": true,
+        "featured_order": 1,
+        "tags": []
+    },
+    {
+        "id": 37,
+        "title": "Knowledge-Guided Machine Learning (KGML): Teaching Machines With a Sense of Logic",
+        "slug": "knowledge-guided-machine-learning-kgml-teaching-machines-with-a-sense-of-logic",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2025-10-07",
+        "reading_time": 7,
+        "presentations": 130,
+        "views": 215,
+        "reads": 56,
+        "statistics_display": {
+            "presentations": "130",
+            "views": "215",
+            "reads": "56"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 38,
+        "title": "FastAPI: The Fast Lane to Building Modern Web APIs",
+        "slug": "fastapi-the-fast-lane-to-building-modern-web-apis",
+        "description": "",
+        "category": "Software Engineering & Developer Tools",
+        "published_date": "2025-10-01",
+        "reading_time": 5,
+        "presentations": 149,
+        "views": 178,
+        "reads": 44,
+        "statistics_display": {
+            "presentations": "149",
+            "views": "178",
+            "reads": "44"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/software-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 39,
+        "title": "Insightify: An End-to-End RAG Project That Actually Works",
+        "slug": "insightify-an-end-to-end-rag-project-that-actually-works",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2025-09-10",
+        "reading_time": 5,
+        "presentations": 211,
+        "views": 238,
+        "reads": 69,
+        "statistics_display": {
+            "presentations": "211",
+            "views": "238",
+            "reads": "69"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 40,
+        "title": "How Memory Works in Transformer LLMs — And Why Long-Term Memory Is Difficult",
+        "slug": "how-memory-works-in-transformer-llms-and-why-long-term-memory-is-difficult",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2025-09-03",
+        "reading_time": 6,
+        "presentations": 200,
+        "views": 595,
+        "reads": 112,
+        "statistics_display": {
+            "presentations": "200",
+            "views": "595",
+            "reads": "112"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 41,
+        "title": "MCP vs LangChain vs LlamaIndex: Do We Really Need All These Frameworks?",
+        "slug": "mcp-vs-langchain-vs-llamaindex-do-we-really-need-all-these-frameworks",
+        "description": "Exploring the different responsibilities of protocols, application frameworks and retrieval systems.",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2025-08-27",
+        "reading_time": 5,
+        "presentations": 732,
+        "views": 1100,
+        "reads": 343,
+        "statistics_display": {
+            "presentations": "732",
+            "views": "1.1K",
+            "reads": "343"
+        },
+        "url": "https://medium.com/aws-in-plain-english/mcp-vs-langchain-vs-llamaindex-do-we-really-need-all-these-frameworks-c485ed127ebb",
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": true,
+        "featured_order": 2,
+        "tags": []
+    },
+    {
+        "id": 42,
+        "title": "Model Context Protocol(MCP): A Practical Upgrade to RAG for AI Agent Workflows",
+        "slug": "model-context-protocol-mcp-a-practical-upgrade-to-rag-for-ai-agent-workflows",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2025-08-20",
+        "reading_time": 7,
+        "presentations": 697,
+        "views": 630,
+        "reads": 182,
+        "statistics_display": {
+            "presentations": "697",
+            "views": "630",
+            "reads": "182"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 43,
+        "title": "Retrieval-Augmented Generation (RAG) in AI: A Complete Beginner-to-Advanced Guide",
+        "slug": "retrieval-augmented-generation-rag-in-ai-a-complete-beginner-to-advanced-guide",
+        "description": "",
+        "category": "LLMs, RAG & Agentic Systems",
+        "published_date": "2025-08-13",
+        "reading_time": 13,
+        "presentations": 989,
+        "views": 753,
+        "reads": 270,
+        "statistics_display": {
+            "presentations": "989",
+            "views": "753",
+            "reads": "270"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/llm-agentic-systems.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 44,
+        "title": "Redshift vs BigQuery vs Snowflake: Choosing the Right Data Warehouse for Your Stack",
+        "slug": "redshift-vs-bigquery-vs-snowflake-choosing-the-right-data-warehouse-for-your-stack",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2025-07-30",
+        "reading_time": 7,
+        "presentations": 452,
+        "views": 383,
+        "reads": 66,
+        "statistics_display": {
+            "presentations": "452",
+            "views": "383",
+            "reads": "66"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 45,
+        "title": "Do We Even Want to Understand AI Or Just Use It?",
+        "slug": "do-we-even-want-to-understand-ai-or-just-use-it",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2025-07-23",
+        "reading_time": 7,
+        "presentations": 285,
+        "views": 69,
+        "reads": 22,
+        "statistics_display": {
+            "presentations": "285",
+            "views": "69",
+            "reads": "22"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 46,
+        "title": "Is AI Making Life Easier — or Just Narrower?",
+        "slug": "is-ai-making-life-easier-or-just-narrower",
+        "description": "",
+        "category": "Machine Learning & AI Concepts",
+        "published_date": "2025-07-16",
+        "reading_time": 5,
+        "presentations": 416,
+        "views": 40,
+        "reads": 15,
+        "statistics_display": {
+            "presentations": "416",
+            "views": "40",
+            "reads": "15"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/machine-learning.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 47,
+        "title": "Why Data Centers Are the New Oil Fields: Powering the AI Boom, One Megawatt at a Time",
+        "slug": "why-data-centers-are-the-new-oil-fields-powering-the-ai-boom-one-megawatt-at-a-time",
+        "description": "",
+        "category": "AI Infrastructure, Hardware & Industry",
+        "published_date": "2025-07-09",
+        "reading_time": 7,
+        "presentations": 228,
+        "views": 121,
+        "reads": 44,
+        "statistics_display": {
+            "presentations": "228",
+            "views": "121",
+            "reads": "44"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/ai-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 48,
+        "title": "From Models to Pipelines: A Practical Guide to Data Modeling, Architectures, and Engineering Tools",
+        "slug": "from-models-to-pipelines-a-practical-guide-to-data-modeling-architectures-and-engineering-tools",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2025-07-03",
+        "reading_time": 6,
+        "presentations": 1100,
+        "views": 451,
+        "reads": 222,
+        "statistics_display": {
+            "presentations": "1.1K",
+            "views": "451",
+            "reads": "222"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 49,
+        "title": "Data Warehouses, Lakes, and Lakehouses: Diving into the Buckets, Brains, and Bytes of Modern Data…",
+        "slug": "data-warehouses-lakes-and-lakehouses-diving-into-the-buckets-brains-and-bytes-of-modern-data",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2025-06-26",
+        "reading_time": 7,
+        "presentations": 501,
+        "views": 192,
+        "reads": 59,
+        "statistics_display": {
+            "presentations": "501",
+            "views": "192",
+            "reads": "59"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 50,
+        "title": "From Hard Drives to the Cloud: A Data Engineer’s Journey Through Modern Storage",
+        "slug": "from-hard-drives-to-the-cloud-a-data-engineers-journey-through-modern-storage",
+        "description": "",
+        "category": "Cloud & Infrastructure",
+        "published_date": "2025-06-11",
+        "reading_time": 5,
+        "presentations": 201,
+        "views": 117,
+        "reads": 35,
+        "statistics_display": {
+            "presentations": "201",
+            "views": "117",
+            "reads": "35"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/cloud-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 51,
+        "title": "Airflow for Data Engineers: Automate Your Pipelines",
+        "slug": "airflow-for-data-engineers-automate-your-pipelines",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2025-06-02",
+        "reading_time": 6,
+        "presentations": 1300,
+        "views": 363,
+        "reads": 134,
+        "statistics_display": {
+            "presentations": "1.3K",
+            "views": "363",
+            "reads": "134"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 52,
+        "title": "Batch vs Streaming Data Ingestion: A Complete Guide for Data Engineers",
+        "slug": "batch-vs-streaming-data-ingestion-a-complete-guide-for-data-engineers",
+        "description": "",
+        "category": "Data Engineering & Analytics",
+        "published_date": "2025-05-26",
+        "reading_time": 7,
+        "presentations": 811,
+        "views": 551,
+        "reads": 187,
+        "statistics_display": {
+            "presentations": "811",
+            "views": "551",
+            "reads": "187"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/data-engineering.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    },
+    {
+        "id": 53,
+        "title": "Decoding AWS Networking: VPCs, Subnets, IGWs, NATs & Route Tables Made Simple",
+        "slug": "decoding-aws-networking-vpcs-subnets-igws-nats-route-tables-made-simple",
+        "description": "",
+        "category": "Cloud & Infrastructure",
+        "published_date": "2025-05-20",
+        "reading_time": 7,
+        "presentations": 292,
+        "views": 547,
+        "reads": 234,
+        "statistics_display": {
+            "presentations": "292",
+            "views": "547",
+            "reads": "234"
+        },
+        "url": null,
+        "image": null,
+        "fallback_image": "images/territories/cloud-infrastructure.webp",
+        "authors": [
+            "Mahimna Darji",
+            "Hema Manasi Potnuru"
+        ],
+        "featured": false,
+        "featured_order": null,
+        "tags": []
+    }
+]

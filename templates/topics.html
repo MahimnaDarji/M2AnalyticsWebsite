@@ -1,0 +1,401 @@
+{% extends "base.html" %}
+{% block title %}Topics | M2Analytics{% endblock %}
+{% block description %}Explore six technical territories covering AI, language models, data engineering, cloud infrastructure, software engineering and AI hardware.{% endblock %}
+{% block body_class %}topics-page{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/topics.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- 01. Hero -->
+<section class="topics-hero" aria-labelledby="topics-hero-title">
+    <div class="topics-hero-background" aria-hidden="true">
+        <img src="{{ url_for('static', filename='images/heroes/topics-hero.webp') }}" alt="" width="1774" height="887" fetchpriority="high">
+    </div>
+    <div class="topics-hero-overlay" aria-hidden="true"></div>
+
+    <div class="container topics-hero-content">
+        <nav class="topics-breadcrumb" aria-label="Breadcrumb">
+            <a href="{{ url_for('home') }}">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Topics</span>
+        </nav>
+
+        <div class="topics-hero-copy">
+            <span class="section-kicker is-light">THE TERRITORY MAP</span>
+            <h1 id="topics-hero-title">Every summit<br>starts with <span>curiosity.</span></h1>
+            <p>Six technical territories. Different challenges, connected ideas and endless opportunities to understand the systems behind modern technology.</p>
+            <div class="topics-hero-actions">
+                <a href="#territory-map" class="button-primary">Explore the territories <span aria-hidden="true">&darr;</span></a>
+                <a href="#elevation-guide" class="topics-hero-secondary">Find your elevation <span aria-hidden="true">&nearr;</span></a>
+            </div>
+        </div>
+
+        <div class="topics-expedition-route" aria-hidden="true">
+            <svg viewBox="0 0 600 500" fill="none">
+                <path class="expedition-route-line" d="M70 450 L155 390 L205 405 L275 300 L330 320 L390 210 L440 230 L510 105" stroke="#D66B35" stroke-width="2.5" stroke-dasharray="6 9" stroke-linecap="round" stroke-linejoin="round"/>
+                <g fill="#162532" stroke="#E88A57" stroke-width="2">
+                    <circle cx="70" cy="450" r="7"/>
+                    <circle cx="155" cy="390" r="6"/>
+                    <circle cx="275" cy="300" r="6"/>
+                    <circle cx="390" cy="210" r="6"/>
+                    <circle cx="440" cy="230" r="6"/>
+                    <circle cx="510" cy="105" r="8"/>
+                </g>
+                <path d="M510 105V70H540L530 80H510" fill="#D66B35" stroke="#D66B35" stroke-width="2"/>
+                <g fill="#F4F5F2" font-size="10" font-weight="600" letter-spacing="2">
+                    <text x="85" y="475">BASE CAMP</text>
+                    <text x="460" y="55">THE SUMMIT</text>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <div class="container topics-hero-bottom">
+        <a href="#territory-overview" class="topics-scroll-indicator">
+            <span class="topics-scroll-line" aria-hidden="true"></span>
+            BEGIN YOUR ASCENT
+        </a>
+        <span class="topics-hero-index">EXPEDITION 03 / TOPICS</span>
+    </div>
+</section>
+
+<!-- 02. Territory overview -->
+<section class="territory-overview" id="territory-overview" aria-labelledby="territory-overview-title">
+    <div class="container territory-overview-layout">
+        <div class="territory-overview-copy">
+            <span class="section-kicker is-light">UNDERSTANDING THE TERRAIN</span>
+            <h2 id="territory-overview-title">Technology is not<br>a single mountain.</h2>
+            <p>Modern systems are built across multiple disciplines. Understanding one often requires exploring another. Our territories organise these connected ideas into distinct areas of technical exploration.</p>
+        </div>
+        <div class="territory-overview-stats">
+            <div class="territory-stat">
+                <span class="territory-stat-index">01 / TERRAIN</span>
+                <strong>{{ "%02d" | format(territories | length) }}</strong>
+                <span>Technical territories</span>
+            </div>
+            <div class="territory-stat">
+                <span class="territory-stat-index">02 / JOURNAL</span>
+                <strong>{{ total_articles }}</strong>
+                <span>Published dispatches</span>
+            </div>
+            <div class="territory-stat">
+                <span class="territory-stat-index">03 / EXPLORATION</span>
+                <strong>03</strong>
+                <span>Learning elevations</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 03. Territory map introduction -->
+<section class="territory-map section-spacing" id="territory-map" aria-labelledby="territory-map-title">
+    <div class="container">
+        <div class="territory-map-header">
+            <div>
+                <span class="section-kicker">THE SIX TERRITORIES</span>
+                <h2 class="section-heading" id="territory-map-title">Choose your terrain.</h2>
+                <p class="section-description">Explore a technical discipline, discover related concepts and follow the connections between different systems.</p>
+            </div>
+            <div class="territory-map-legend">
+                <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    <circle cx="20" cy="20" r="16" stroke="currentColor"/>
+                    <path d="M20 1V7M20 33V39M1 20H7M33 20H39" stroke="currentColor"/>
+                    <path d="M26 14L23 23L14 26L17 17Z" stroke="#D66B35" stroke-width="1.5"/>
+                </svg>
+                <div>
+                    <strong>EXPLORATION MAP</strong>
+                    <span>{{ territories | length }} connected territories</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PART 2 CONTINUES BELOW -->
+
+
+        <div class="territory-map-grid">
+            {% for slug, territory in territories.items() %}
+            <article class="territory-map-card" data-territory="{{ slug }}">
+                <a href="{{ url_for('territory', slug=slug) }}" class="territory-card-link">
+                    <div class="territory-card-image">
+                        <img src="{{ url_for('static', filename='images/territories/' ~ territory.image) }}" alt="" width="768" height="341" loading="lazy" decoding="async">
+                        <div class="territory-card-overlay" aria-hidden="true"></div>
+                        <span class="territory-card-index">TERRITORY / {{ "%02d" | format(loop.index) }}</span>
+                        <span class="territory-card-compass" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="13" stroke="currentColor"/>
+                                <path d="M21 11L18 18L11 21L14 14Z" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="territory-card-content">
+                        <div class="territory-card-meta">
+                            <span class="territory-card-marker"></span>
+                            <span>{{ territory.count | default(0) }} {{ 'dispatch' if territory.count == 1 else 'dispatches' }}</span>
+                        </div>
+                        <h3>{{ territory.name }}</h3>
+                        <p>{{ territory.description }}</p>
+                        <div class="territory-card-footer">
+                            <span>Explore territory</span>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M5 12H19M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </a>
+            </article>
+            {% endfor %}
+        </div>
+
+        <div class="territory-map-note">
+            <span class="territory-note-marker" aria-hidden="true"></span>
+            <p>These territories are connected, not isolated. A single technical problem can take you across several disciplines.</p>
+            <a href="{{ url_for('insights') }}" class="text-link">Browse all dispatches &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<!-- 04. Elevation guide -->
+<section class="elevation-guide section-spacing" id="elevation-guide" aria-labelledby="elevation-guide-title">
+    <div class="container">
+        <div class="elevation-guide-header">
+            <span class="section-kicker">THE LEARNING ASCENT</span>
+            <h2 class="section-heading" id="elevation-guide-title">Find your elevation.</h2>
+            <p class="section-description">Understanding technology is a gradual ascent. Build strong foundations, connect concepts through practical work and explore the complexity of real-world systems.</p>
+        </div>
+
+        <div class="elevation-landscape">
+            <img src="{{ url_for('static', filename='images/landscapes/elevation-guide.webp') }}" alt="Mountain landscape illustrating a gradual ascent from the valley to the summit" width="1536" height="512" loading="lazy" decoding="async">
+            <div class="elevation-landscape-overlay" aria-hidden="true"></div>
+            <div class="elevation-landscape-labels" aria-hidden="true">
+                <span class="elevation-label elevation-label-base">01 / BASE CAMP</span>
+                <span class="elevation-label elevation-label-ridge">02 / THE RIDGELINE</span>
+                <span class="elevation-label elevation-label-summit">03 / THE SUMMIT</span>
+            </div>
+        </div>
+
+        {% set elevations = [
+            {
+                "number": "01",
+                "class": "base",
+                "name": "Base Camp",
+                "level": "FOUNDATIONS",
+                "description": "Build a clear understanding of fundamental concepts, terminology and the principles behind modern technologies.",
+                "focus": ["Core concepts", "Technical terminology", "Fundamental principles"]
+            },
+            {
+                "number": "02",
+                "class": "ridge",
+                "name": "The Ridgeline",
+                "level": "APPLIED UNDERSTANDING",
+                "description": "Connect foundational knowledge with practical implementations, architectural decisions and engineering trade-offs.",
+                "focus": ["Practical implementations", "Framework comparisons", "System architecture"]
+            },
+            {
+                "number": "03",
+                "class": "summit",
+                "name": "The Summit",
+                "level": "ADVANCED SYSTEMS",
+                "description": "Investigate complex technical systems, production challenges, research developments and emerging engineering approaches.",
+                "focus": ["Production systems", "Performance and scale", "Research and innovation"]
+            }
+        ] %}
+
+        <div class="elevation-levels">
+            {% for elevation in elevations %}
+            <article class="elevation-level elevation-{{ elevation.class }}">
+                <div class="elevation-level-top">
+                    <span class="elevation-level-number">{{ elevation.number }}</span>
+                    <div class="elevation-level-symbol" aria-hidden="true">
+                        {% for step in range(loop.index) %}<span></span>{% endfor %}
+                    </div>
+                </div>
+                <span class="elevation-level-category">{{ elevation.level }}</span>
+                <h3>{{ elevation.name }}</h3>
+                <p>{{ elevation.description }}</p>
+                <ul class="elevation-focus-list">
+                    {% for item in elevation.focus %}
+                    <li><span aria-hidden="true"></span>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </article>
+            {% endfor %}
+        </div>
+
+        <div class="elevation-guide-note">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 11V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="12" cy="7.5" r=".9" fill="currentColor"/>
+            </svg>
+            <p>There is no fixed route to the summit. These elevations are a learning guide, not difficulty ratings or prerequisites for individual articles.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PART 3 CONTINUES BELOW -->
+
+
+<!-- 05. Expedition milestones -->
+<section class="expedition-milestones section-spacing" id="expedition-milestones" aria-labelledby="milestones-title">
+    <div class="container">
+
+        <div class="milestones-header">
+            <span class="section-kicker is-light">THE JOURNEY SO FAR</span>
+            <h2 class="section-heading" id="milestones-title">Every step counts.</h2>
+            <p>What began as a shared curiosity has grown into an independent technical publication. Each dispatch represents another step in our ongoing exploration.</p>
+        </div>
+
+        <div class="milestones-landscape">
+
+            <img
+                src="{{ url_for('static', filename='images/landscapes/journey-milestones.webp') }}"
+                alt="An ascending alpine mountain range representing the M2Analytics journey"
+                width="1536"
+                height="512"
+                loading="lazy"
+                decoding="async">
+
+            <div class="milestones-landscape-overlay" aria-hidden="true"></div>
+
+            <!-- SVG expedition route -->
+            <svg class="milestones-route" viewBox="0 0 1200 400"
+                 preserveAspectRatio="none" fill="none"
+                 role="img" aria-label="Expedition route ascending across four milestones">
+
+                <defs>
+                    <filter id="milestone-glow">
+                        <feGaussianBlur stdDeviation="5" result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <path class="milestone-route-shadow"
+                      d="M105 315 C190 300 250 275 365 265 S555 205 650 190 S850 115 1050 65"/>
+
+                <path class="milestone-route-line"
+                      pathLength="100"
+                      d="M105 315 C190 300 250 275 365 265 S555 205 650 190 S850 115 1050 65"/>
+
+                <g class="milestone-checkpoint"
+   data-checkpoint="1" data-value="2025"
+   data-title="The beginning"
+   data-description="M2Analytics began its journey into technical writing and exploration."
+   tabindex="0" role="button" aria-pressed="false"
+   aria-label="Checkpoint 1: The beginning">
+    <circle class="checkpoint-ring" cx="105" cy="315" r="13"/>
+    <circle class="checkpoint-dot" cx="105" cy="315" r="4"/>
+</g>
+
+<g class="milestone-checkpoint"
+   data-checkpoint="2" data-value="02"
+   data-title="Fellow explorers"
+   data-description="Two authors bringing together their curiosity, research and engineering perspectives."
+   tabindex="0" role="button" aria-pressed="false"
+   aria-label="Checkpoint 2: Fellow explorers">
+    <circle class="checkpoint-ring" cx="365" cy="265" r="13"/>
+    <circle class="checkpoint-dot" cx="365" cy="265" r="4"/>
+</g>
+
+<g class="milestone-checkpoint"
+   data-checkpoint="3" data-value="53"
+   data-title="Published dispatches"
+   data-description="A growing collection of technical explanations, comparisons and investigations."
+   tabindex="0" role="button" aria-pressed="false"
+   aria-label="Checkpoint 3: Published dispatches">
+    <circle class="checkpoint-ring" cx="650" cy="190" r="13"/>
+    <circle class="checkpoint-dot" cx="650" cy="190" r="4"/>
+</g>
+
+<g class="milestone-checkpoint"
+   data-checkpoint="4" data-value="6"
+   data-title="Technical territories"
+   data-description="An expanding understanding of the disciplines behind modern technology."
+   tabindex="0" role="button" aria-pressed="false"
+   aria-label="Checkpoint 4: Technical territories">
+    <circle class="checkpoint-ring" cx="1050" cy="65" r="15"/>
+    <circle class="checkpoint-dot" cx="1050" cy="65" r="5"/>
+</g>
+
+                <!-- Summit flag -->
+                <path d="M1050 65 V20" stroke="#F4F5F2" stroke-width="2"/>
+                <path d="M1050 20 H1095 L1080 34 H1050 Z"
+                      fill="#D66B35" stroke="#D66B35"/>
+
+                <text x="1050" y="10" text-anchor="middle"
+                      fill="#F4F5F2" font-size="13"
+                      font-weight="700" letter-spacing="2">
+                    THE SUMMIT
+                </text>
+            </svg>
+
+            <div class="milestones-landscape-caption">
+                <span>OUR EXPEDITION</span>
+                <span>ONE STEP AT A TIME</span>
+            </div>
+        </div>
+
+        <div class="milestone-info"
+     id="milestone-info"
+     aria-live="polite"
+     aria-atomic="true"
+     hidden>
+
+    <span class="milestone-info-index" id="milestone-index"></span>
+
+    <strong class="milestone-info-value" id="milestone-value"></strong>
+
+    <h3 id="milestone-title"></h3>
+
+    <p id="milestone-description"></p>
+
+</div>
+
+<p class="milestone-instruction">
+    SELECT A CHECKPOINT TO EXPLORE OUR JOURNEY
+</p>
+
+
+        <div class="milestones-continuation">
+            <span class="continuation-marker" aria-hidden="true"></span>
+            <span>THE NEXT CHECKPOINT IS STILL AHEAD</span>
+        </div>
+
+    </div>
+</section>
+<!-- 06. Closing section -->
+<section class="topics-closing" aria-labelledby="topics-closing-title">
+    <div class="topics-closing-background" aria-hidden="true">
+        <img src="{{ url_for('static', filename='images/landscapes/light-panorama.webp') }}" alt="" width="1254" height="418" loading="lazy">
+    </div>
+    <div class="topics-closing-overlay" aria-hidden="true"></div>
+
+    <div class="container topics-closing-content">
+        <svg class="topics-closing-symbol" width="84" height="58" viewBox="0 0 84 58" fill="none" aria-hidden="true">
+            <path d="M4 51L24 15L42 39L58 6L80 51" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M58 6V1H73L68 6H58" fill="#D66B35" stroke="#D66B35"/>
+        </svg>
+
+        <span class="section-kicker">YOUR NEXT EXPEDITION</span>
+        <h2 id="topics-closing-title">The terrain is vast.<br>Keep exploring.</h2>
+        <p>Start with a question, follow your curiosity and discover something new in our collection of technical dispatches.</p>
+
+        <div class="topics-closing-actions">
+            <a href="{{ url_for('insights') }}" class="button-primary">Explore the journal <span aria-hidden="true">&rarr;</span></a>
+            <a href="#territory-map" class="topics-closing-secondary">Return to the territory map <span aria-hidden="true">&uarr;</span></a>
+        </div>
+
+        <span class="topics-closing-signature">M2ANALYTICS / NOTES FROM THE HARD PARTS</span>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/topics.js') }}" defer></script>
+{% endblock %}

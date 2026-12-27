@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Document Configuration -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#162532">
+    <meta name="author" content="M2Analytics">
+
+    <title>{% block title %}M2Analytics{% endblock %}</title>
+
+    <meta name="description"
+          content="{% block description %}M2Analytics is an independent technical publication exploring AI, data, engineering and modern technology.{% endblock %}">
+
+    {% block metadata %}{% endblock %}
+
+    <!-- Typography -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Shared Stylesheet -->
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/base.css') }}">
+
+    {% block styles %}{% endblock %}
+
+</head>
+
+<body class="{% block body_class %}{% endblock %}">
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- ========================================
+         SHARED NAVIGATION
+    ========================================= -->
+
+    <header class="site-header" id="site-header">
+
+        <div class="header-container">
+
+            <a href="{{ url_for('home') }}"
+               class="site-brand"
+               aria-label="M2Analytics homepage">
+
+                <svg class="brand-symbol"
+                     viewBox="0 0 72 48"
+                     fill="none"
+                     aria-hidden="true">
+
+                    <path d="M3 42 L21 10 L36 32 L49 4 L69 42"
+                          stroke="currentColor"
+                          stroke-width="3"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+
+                    <path d="M49 4 V0 H61 L57 4 H49"
+                          fill="#D66B35"
+                          stroke="#D66B35"
+                          stroke-width="1"/>
+
+                </svg>
+
+                <span class="brand-wordmark">
+                    <span class="brand-m2">M2</span><span class="brand-analytics">Analytics</span>
+                </span>
+
+            </a>
+
+            <nav class="primary-navigation"
+                 id="primary-navigation"
+                 aria-label="Primary navigation">
+
+                {% set navigation = [
+                    ('home', 'Home'),
+                    ('insights', 'Insights'),
+                    ('topics', 'Topics'),
+                    ('about', 'About'),
+                    ('contact', 'Contact')
+                ] %}
+
+                {% for endpoint, label in navigation %}
+
+                    <a href="{{ url_for(endpoint) }}"
+                       class="nav-link{% if active_page == endpoint %} is-active{% endif %}"
+                       {% if active_page == endpoint %}aria-current="page"{% endif %}>
+
+                        {{ label }}
+
+                    </a>
+
+                {% endfor %}
+
+            </nav>
+
+            <div class="header-actions">
+
+                <button type="button"
+                        class="header-search-button"
+                        id="search-toggle"
+                        aria-label="Search insights"
+                        aria-controls="search-overlay"
+                        aria-expanded="false"
+                        aria-haspopup="dialog">
+
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+
+                        <circle cx="10.5" cy="10.5" r="6.5"
+                                stroke="currentColor"
+                                stroke-width="1.6"/>
+
+                        <path d="M15.5 15.5 L21 21"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+                </button>
+
+                <a href="{{ url_for('home') }}#newsletter"
+                   class="header-subscribe-button">
+
+                    <span>Join the expedition</span>
+
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+
+                        <path d="M5 12 H19 M13 6 L19 12 L13 18"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                    </svg>
+
+                </a>
+
+                <button type="button"
+                        class="mobile-menu-toggle"
+                        id="mobile-menu-toggle"
+                        aria-label="Open navigation"
+                        aria-controls="primary-navigation"
+                        aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ========================================
+         PAGE CONTENT
+    ========================================= -->
+
+    <main id="main-content">
+
+        {% block content %}{% endblock %}
+
+    </main>
+
+    <!-- ========================================
+         SHARED FOOTER
+    ========================================= -->
+
+    <footer class="site-footer" id="site-footer">
+
+        <div class="footer-landscape" aria-hidden="true"></div>
+
+        <div class="footer-overlay" aria-hidden="true"></div>
+
+        <div class="footer-container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand-column">
+
+                    <a href="{{ url_for('home') }}"
+                       class="footer-brand"
+                       aria-label="M2Analytics homepage">
+
+                        <svg class="footer-brand-symbol"
+                             viewBox="0 0 72 48"
+                             fill="none"
+                             aria-hidden="true">
+
+                            <path d="M3 42 L21 10 L36 32 L49 4 L69 42"
+                                  stroke="currentColor"
+                                  stroke-width="3"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+
+                            <path d="M49 4 V0 H61 L57 4 H49"
+                                  fill="#D66B35"
+                                  stroke="#D66B35"
+                                  stroke-width="1"/>
+
+                        </svg>
+
+                        <span>M2Analytics</span>
+
+                    </a>
+
+                    <p class="footer-tagline">
+                        Notes from the hard parts.
+                    </p>
+
+                    <p class="footer-description">
+                        An independent technical publication exploring
+                        AI, data, engineering and the systems shaping
+                        modern technology.
+                    </p>
+
+                </div>
+
+                <div class="footer-navigation-column">
+
+                    <h2 class="footer-column-heading">Explore</h2>
+
+                    <a href="{{ url_for('home') }}">Home</a>
+                    <a href="{{ url_for('insights') }}">Insights</a>
+                    <a href="{{ url_for('topics') }}">Topics</a>
+                    <a href="{{ url_for('about') }}">About</a>
+
+                </div>
+
+                <div class="footer-navigation-column">
+
+                    <h2 class="footer-column-heading">Connect</h2>
+
+                    <a href="{{ url_for('contact') }}">Contact</a>
+
+                    <a href="{{ url_for('home') }}#newsletter">
+                        Newsletter
+                    </a>
+
+                    <a href="https://medium.com/@m2analytics1117"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Medium &nearr;
+                    </a>
+
+                </div>
+
+                <div class="footer-expedition-column">
+
+                    <span class="footer-expedition-label">
+                        THE EXPEDITION CONTINUES
+                    </span>
+
+                    <p>
+                        There is always another summit
+                        worth exploring.
+                    </p>
+
+                    <a href="{{ url_for('insights') }}"
+                       class="footer-expedition-link">
+
+                        Explore our writing &rarr;
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">
+                    &copy; <span id="copyright-year">2026</span>
+                    M2Analytics. All rights reserved.
+                </p>
+
+                <p class="footer-founders">
+                    Founded by Mahimna &amp; Manasi
+                </p>
+
+                <button type="button"
+                        class="back-to-top"
+                        id="back-to-top"
+                        aria-label="Back to top">
+
+                    Back to summit &uarr;
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================================
+         GLOBAL SEARCH OVERLAY
+    ========================================= -->
+
+    <div class="search-overlay"
+         id="search-overlay"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="search-title"
+         hidden>
+
+        <div class="search-backdrop"
+             id="search-backdrop"
+             aria-hidden="true">
+        </div>
+
+        <div class="search-panel">
+
+            <div class="search-panel-header">
+
+                <span class="search-kicker">
+                    EXPLORE THE TERRAIN
+                </span>
+
+                <button type="button"
+                        class="search-close"
+                        id="search-close"
+                        aria-label="Close search">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+            <h2 id="search-title">
+                What are you exploring?
+            </h2>
+
+            <form class="global-search-form"
+                  action="{{ url_for('insights') }}"
+                  method="get"
+                  role="search">
+
+                <div class="search-input-wrapper">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <circle cx="10.5" cy="10.5" r="6.5"
+                                stroke="currentColor"
+                                stroke-width="1.6"/>
+
+                        <path d="M15.5 15.5 L21 21"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+                    <input type="search"
+                           name="q"
+                           id="global-search-input"
+                           placeholder="Search articles, topics and technologies..."
+                           aria-label="Search articles"
+                           autocomplete="off"
+                           required>
+
+                    <button type="submit"
+                            class="search-submit">
+
+                        Search &rarr;
+
+                    </button>
+
+                </div>
+
+            </form>
+
+            <div class="search-suggestions">
+
+                <span class="search-suggestions-label">
+                    Popular territories
+                </span>
+
+                <div class="search-suggestion-links">
+
+                    <a href="{{ url_for('territory', slug='llm-agentic-systems') }}">
+                        LLMs &amp; Agents
+                    </a>
+
+                    <a href="{{ url_for('territory', slug='machine-learning') }}">
+                        Machine Learning
+                    </a>
+
+                    <a href="{{ url_for('territory', slug='data-engineering') }}">
+                        Data Engineering
+                    </a>
+
+                    <a href="{{ url_for('territory', slug='cloud-infrastructure') }}">
+                        Cloud
+                    </a>
+
+                    <a href="{{ url_for('territory', slug='software-engineering') }}">
+                        Software Engineering
+                    </a>
+
+                    <a href="{{ url_for('territory', slug='ai-infrastructure') }}">
+                        AI Infrastructure
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script src="{{ url_for('static', filename='js/base.js') }}"
+            defer></script>
+
+    {% block scripts %}{% endblock %}
+
+</body>
+
+</html>

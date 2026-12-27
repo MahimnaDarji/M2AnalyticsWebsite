@@ -1,0 +1,1643 @@
+﻿/* ==================================================
+   M2ANALYTICS
+   HOMEPAGE STYLESHEET
+================================================== */
+
+.home-page {
+    background: var(--fog);
+}
+
+.home-page main {
+    overflow: clip;
+}
+
+
+/* ==================================================
+   01. HOMEPAGE HERO
+================================================== */
+
+.home-hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 760px;
+    min-height: max(760px, 92svh);
+    padding-top: var(--header-height);
+    padding-bottom: 110px;
+    background: var(--slate-deep);
+    color: var(--fog);
+    overflow: hidden;
+}
+
+.home-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+}
+
+.home-hero-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.home-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 33, 45, 0.86) 0%,
+            rgba(16, 33, 45, 0.65) 30%,
+            rgba(16, 33, 45, 0.20) 65%,
+            transparent 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(16, 33, 45, 0.45) 0%,
+            transparent 30%,
+            transparent 65%,
+            rgba(16, 33, 45, 0.95) 100%
+        );
+}
+
+.home-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-block: 65px;
+}
+
+.hero-copy {
+    max-width: 760px;
+}
+
+.hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+    color: var(--glacier);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.19em;
+    line-height: 1.8;
+}
+
+.hero-eyebrow-marker {
+    display: block;
+    flex-shrink: 0;
+    width: 9px;
+    height: 9px;
+    background: var(--ember);
+    transform: rotate(45deg);
+}
+
+.home-hero h1 {
+    font-size: clamp(3.5rem, 6.4vw, 7rem);
+    font-weight: 700;
+    letter-spacing: -0.065em;
+    line-height: 1.04;
+    text-wrap: balance;
+}
+
+.home-hero h1 span {
+    color: var(--ember-light);
+}
+
+.hero-description {
+    max-width: 570px;
+    margin-top: 32px;
+    color: var(--glacier);
+    font-size: clamp(1rem, 1.3vw, 1.18rem);
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    margin-top: 38px;
+}
+
+.hero-actions .button-primary,
+.hero-actions .button-outline {
+    min-height: 56px;
+    padding-inline: 26px;
+}
+
+.hero-actions .button-outline {
+    border-color: rgba(244, 245, 242, 0.55);
+    color: var(--fog);
+}
+
+.hero-actions .button-outline:hover {
+    background: rgba(244, 245, 242, 0.12);
+    border-color: var(--fog);
+}
+
+
+/* ==================================================
+   HERO BOTTOM DETAILS
+================================================== */
+
+.hero-bottom {
+    position: absolute;
+    right: 0;
+    bottom: 35px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.hero-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--glacier);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    transition: color var(--transition-fast);
+}
+
+.hero-scroll-link:hover {
+    color: var(--ember-light);
+}
+
+.hero-scroll-line {
+    display: block;
+    width: 35px;
+    height: 1px;
+    background: var(--ember);
+}
+
+.hero-scroll-link svg {
+    width: 17px;
+    height: 17px;
+    transition: transform var(--transition-normal);
+}
+
+.hero-scroll-link:hover svg {
+    transform: translateY(4px);
+}
+
+.hero-coordinate-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.hero-coordinate-marker {
+    display: block;
+    width: 10px;
+    height: 10px;
+    margin-top: 7px;
+    border: 1px solid var(--ember-light);
+    transform: rotate(45deg);
+}
+
+.hero-coordinate-label div > span {
+    color: var(--ember-light);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+}
+
+.hero-coordinate-label p {
+    margin-top: 3px;
+    color: var(--glacier);
+    font-size: 0.8rem;
+}
+
+
+/* ==================================================
+   02. EXPEDITION OVERVIEW
+================================================== */
+
+.expedition-overview {
+    position: relative;
+    background: var(--slate-dark);
+    color: var(--fog);
+    border-top: 1px solid rgba(221, 226, 229, 0.13);
+}
+
+.expedition-overview-inner {
+    display: grid;
+    grid-template-columns: 1fr 2.1fr;
+    align-items: center;
+    gap: 55px;
+    padding-block: 48px;
+}
+
+.overview-introduction {
+    padding-right: 25px;
+}
+
+.overview-kicker {
+    display: block;
+    margin-bottom: 13px;
+    color: var(--ember-light);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+}
+
+.overview-introduction p {
+    color: var(--glacier);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+.expedition-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin: 0;
+}
+
+.expedition-stat {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px clamp(15px, 3vw, 40px);
+    border-left: 1px solid var(--border-dark);
+}
+
+.expedition-stat dt {
+    color: #BBC6CE;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+.expedition-stat dd {
+    margin: 0;
+    color: var(--fog);
+    font-size: clamp(2.3rem, 3.5vw, 3.5rem);
+    font-weight: 600;
+    letter-spacing: -0.055em;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.expedition-stat dd.stat-text {
+    font-size: clamp(1.5rem, 2.5vw, 2.65rem);
+}
+
+
+/* ==================================================
+   SHARED HOMEPAGE SECTION HEADERS
+================================================== */
+
+.home-section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+    margin-bottom: 55px;
+}
+
+.home-section-heading {
+    max-width: 780px;
+}
+
+.home-section-header .section-description {
+    max-width: 620px;
+}
+
+.section-view-all {
+    flex-shrink: 0;
+    margin-bottom: 5px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--ember);
+}
+
+
+/* ==================================================
+   03. FEATURED DISPATCHES
+================================================== */
+
+.featured-dispatches {
+    background: var(--fog);
+}
+
+.featured-editorial-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.25fr)
+        minmax(0, 1fr);
+    gap: 32px 45px;
+    align-items: start;
+}
+
+.dispatch-article {
+    min-width: 0;
+}
+
+.dispatch-primary {
+    grid-row: span 2;
+    padding-right: 35px;
+    border-right: 1px solid var(--border-light);
+}
+
+.dispatch-image-link {
+    display: block;
+}
+
+.dispatch-image {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--stone);
+}
+
+.dispatch-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 650ms ease;
+}
+
+.dispatch-image-link:hover img {
+    transform: scale(1.045);
+}
+
+.dispatch-image-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(16, 33, 45, 0.50),
+            transparent 45%,
+            rgba(16, 33, 45, 0.18)
+        );
+    pointer-events: none;
+}
+
+.dispatch-primary .dispatch-image {
+    aspect-ratio: 16 / 10;
+}
+
+.dispatch-number {
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    color: var(--white);
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+.dispatch-featured-label {
+    position: absolute;
+    right: 17px;
+    bottom: 17px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    background: var(--slate-deep);
+    color: var(--fog);
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+}
+
+.dispatch-featured-label > span {
+    width: 6px;
+    height: 6px;
+    background: var(--ember);
+    transform: rotate(45deg);
+}
+
+.dispatch-content {
+    padding-top: 24px;
+}
+
+.dispatch-category {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    color: var(--ember-dark);
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.dispatch-category-marker {
+    display: block;
+    flex-shrink: 0;
+    width: 6px;
+    height: 6px;
+    background: var(--ember);
+    transform: rotate(45deg);
+}
+
+.dispatch-title {
+    font-size: clamp(1.45rem, 2.2vw, 2.3rem);
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.035em;
+}
+
+.dispatch-title a {
+    transition: color var(--transition-fast);
+}
+
+.dispatch-title a:hover {
+    color: var(--ember-dark);
+}
+
+.dispatch-description {
+    margin-top: 16px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.85;
+}
+
+.dispatch-read-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    color: var(--ember-dark);
+    font-size: 0.78rem;
+    font-weight: 600;
+    transition: gap var(--transition-normal);
+}
+
+.dispatch-read-link:hover {
+    gap: 15px;
+}
+
+
+/* ==================================================
+   SECONDARY FEATURED DISPATCHES
+================================================== */
+
+.dispatch-secondary {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 22px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.dispatch-secondary:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.dispatch-secondary .dispatch-image {
+    aspect-ratio: 4 / 5;
+}
+
+.dispatch-secondary .dispatch-content {
+    padding-top: 2px;
+}
+
+.dispatch-secondary .dispatch-number {
+    top: 12px;
+    left: 12px;
+    font-size: 0.55rem;
+}
+
+.dispatch-secondary .dispatch-category {
+    margin-bottom: 10px;
+    font-size: 0.58rem;
+}
+
+.dispatch-secondary .dispatch-title {
+    font-size: clamp(1rem, 1.4vw, 1.4rem);
+    line-height: 1.45;
+    letter-spacing: -0.025em;
+}
+
+.dispatch-secondary .dispatch-description {
+    margin-top: 10px;
+    font-size: 0.78rem;
+    line-height: 1.75;
+}
+
+.dispatch-secondary .dispatch-read-link {
+    margin-top: 15px;
+    font-size: 0.72rem;
+}
+
+
+/* ==================================================
+   04. TECHNICAL TERRITORIES
+================================================== */
+
+.home-territories {
+    position: relative;
+    isolation: isolate;
+    background: #E5E9E9;
+}
+
+.territory-atmosphere {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(
+            180deg,
+            var(--fog) 0%,
+            rgba(244, 245, 242, 0) 18%,
+            rgba(221, 226, 229, 0.40) 75%,
+            var(--glacier) 100%
+        );
+    pointer-events: none;
+}
+
+.territory-editorial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 55px 30px;
+}
+
+.home-territory {
+    min-width: 0;
+}
+
+.territory-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.territory-image {
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: 2.1 / 1;
+    overflow: hidden;
+    background: var(--stone);
+}
+
+.territory-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 650ms ease;
+}
+
+.territory-image-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(16, 33, 45, 0.35),
+            transparent 55%
+        );
+    transition: opacity var(--transition-normal);
+}
+
+.territory-link:hover .territory-image img {
+    transform: scale(1.055);
+}
+
+.territory-link:hover .territory-image-overlay {
+    opacity: 0.5;
+}
+
+.territory-index {
+    position: absolute;
+    top: 14px;
+    left: 15px;
+    color: var(--white);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+}
+
+.territory-image-arrow {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    width: 32px;
+    height: 32px;
+    padding: 7px;
+    background: var(--slate-deep);
+    color: var(--fog);
+    transition:
+        background var(--transition-normal),
+        color var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.territory-link:hover .territory-image-arrow {
+    background: var(--ember);
+    color: var(--slate-dark);
+    transform: translate(2px, -2px);
+}
+
+.territory-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: 23px 20px;
+    border-bottom: 1px solid rgba(56, 73, 89, 0.25);
+    transition: border-color var(--transition-normal);
+}
+
+.territory-link:hover .territory-content {
+    border-color: var(--ember);
+}
+
+.territory-content-heading h3 {
+    font-size: clamp(1.15rem, 1.55vw, 1.55rem);
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: -0.025em;
+    transition: color var(--transition-fast);
+}
+
+.territory-link:hover h3 {
+    color: var(--ember-dark);
+}
+
+.territory-content p {
+    margin-top: 12px;
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+.territory-explore-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    color: var(--ember-dark);
+    font-size: 0.75rem;
+    font-weight: 600;
+    transition: gap var(--transition-normal);
+}
+
+.territory-link:hover .territory-explore-label {
+    gap: 16px;
+}
+
+
+/* ==================================================
+   TERRITORY BOTTOM NOTE
+================================================== */
+
+.territory-bottom-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 70px;
+    color: var(--stone);
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+.territory-note-line {
+    width: 65px;
+    height: 1px;
+    flex-shrink: 0;
+    background: rgba(56, 73, 89, 0.30);
+}
+
+
+/* ==================================================
+   05. FOUNDERS AND PHILOSOPHY
+================================================== */
+
+.home-philosophy {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 690px;
+    padding-block: 110px;
+    overflow: hidden;
+    background: var(--glacier);
+}
+
+.philosophy-landscape {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+}
+
+.philosophy-landscape img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 65% center;
+}
+
+.philosophy-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(221, 226, 229, 0.99) 0%,
+            rgba(221, 226, 229, 0.97) 25%,
+            rgba(221, 226, 229, 0.86) 40%,
+            rgba(221, 226, 229, 0.25) 70%,
+            transparent 100%
+        ),
+        linear-gradient(
+            180deg,
+            var(--glacier) 0%,
+            transparent 18%,
+            transparent 82%,
+            var(--fog) 100%
+        );
+}
+
+.philosophy-container {
+    position: relative;
+    z-index: 1;
+}
+
+.philosophy-copy {
+    max-width: 560px;
+}
+
+.philosophy-copy .section-heading {
+    font-size: clamp(2.2rem, 3.8vw, 4rem);
+}
+
+.philosophy-lead {
+    margin-top: 28px;
+    color: var(--slate-deep);
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+.philosophy-description {
+    margin-top: 18px;
+    color: var(--stone);
+    font-size: 0.92rem;
+    line-height: 1.9;
+}
+
+.philosophy-copy .button-secondary {
+    margin-top: 30px;
+}
+
+.philosophy-signature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.philosophy-signature-line {
+    width: 35px;
+    height: 1px;
+    background: var(--ember);
+}
+
+.philosophy-signature div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.philosophy-signature strong {
+    color: var(--slate-deep);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.philosophy-signature div > span {
+    color: var(--stone);
+    font-size: 0.72rem;
+}
+
+
+/* ==================================================
+   06. PUBLICATION PRINCIPLES
+================================================== */
+
+.home-principles {
+    background: var(--fog);
+}
+
+.principles-heading {
+    max-width: 780px;
+    margin-bottom: 65px;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+}
+
+.principle {
+    padding-top: 28px;
+    border-top: 1px solid rgba(56, 73, 89, 0.25);
+}
+
+.principle-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.principle-number {
+    color: var(--mist);
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -0.06em;
+    line-height: 1;
+}
+
+.principle-top svg {
+    width: 55px;
+    height: 55px;
+    color: var(--stone);
+    transition: color var(--transition-normal);
+}
+
+.principle:hover .principle-top svg {
+    color: var(--ember-dark);
+}
+
+.principle h3 {
+    margin-bottom: 15px;
+    font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: -0.025em;
+}
+
+.principle p {
+    max-width: 350px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+
+/* ==================================================
+   07. NEWSLETTER AND BASE CAMP
+================================================== */
+
+.home-newsletter {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 540px;
+    padding-block: 100px 120px;
+    overflow: hidden;
+    background: var(--glacier);
+}
+
+.newsletter-landscape {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+}
+
+.newsletter-landscape img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.newsletter-atmosphere {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(
+            180deg,
+            var(--fog) 0%,
+            rgba(244, 245, 242, 0.70) 22%,
+            rgba(221, 226, 229, 0.55) 65%,
+            rgba(221, 226, 229, 0.25) 100%
+        ),
+        radial-gradient(
+            ellipse at center,
+            rgba(244, 245, 242, 0.92) 0%,
+            rgba(244, 245, 242, 0.70) 40%,
+            transparent 80%
+        );
+}
+
+.newsletter-container {
+    position: relative;
+    z-index: 1;
+}
+
+.newsletter-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 720px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.newsletter-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 23px;
+    color: var(--slate-deep);
+}
+
+.newsletter-content .section-kicker {
+    margin-bottom: 18px;
+}
+
+.newsletter-content .section-heading {
+    font-size: clamp(2.4rem, 4.5vw, 4.2rem);
+}
+
+.newsletter-description {
+    max-width: 550px;
+    margin-top: 24px;
+    color: var(--stone);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.85;
+}
+
+.newsletter-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+.newsletter-actions .button-primary {
+    min-height: 56px;
+    padding-inline: 28px;
+}
+
+.newsletter-note {
+    margin-top: 20px;
+    color: var(--stone);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+
+/* ==================================================
+   OPTIONAL SCROLL REVEAL
+
+   Content remains visible when JavaScript is disabled.
+================================================== */
+
+.home-page.reveal-enabled .home-reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+        opacity 650ms ease,
+        transform 650ms ease;
+}
+
+.home-page.reveal-enabled .home-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.home-page.reveal-enabled .home-reveal:focus-within {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   LARGE TABLETS AND SMALL LAPTOPS
+================================================== */
+
+@media (max-width: 1200px) {
+
+    .home-hero {
+        min-height: 720px;
+    }
+
+    .hero-copy {
+        max-width: 650px;
+    }
+
+    .featured-editorial-grid {
+        gap: 30px;
+    }
+
+    .dispatch-primary {
+        padding-right: 25px;
+    }
+
+    .dispatch-secondary {
+        gap: 17px;
+    }
+
+    .territory-editorial-grid {
+        gap: 40px 25px;
+    }
+
+    .philosophy-copy {
+        max-width: 500px;
+    }
+
+    .principles-grid {
+        gap: 30px;
+    }
+}
+
+
+/* ==================================================
+   TABLET LAYOUT
+================================================== */
+
+@media (max-width: 1024px) {
+
+    .home-hero {
+        min-height: 700px;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(3.5rem, 7.5vw, 5.8rem);
+    }
+
+    .home-hero-background img {
+        object-position: 60% center;
+    }
+
+    .home-hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(16, 33, 45, 0.88),
+                rgba(16, 33, 45, 0.55) 55%,
+                rgba(16, 33, 45, 0.12)
+            ),
+            linear-gradient(
+                180deg,
+                rgba(16, 33, 45, 0.35),
+                transparent 35%,
+                transparent 65%,
+                var(--slate-dark)
+            );
+    }
+
+    .expedition-overview-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-block: 38px;
+    }
+
+    .overview-introduction {
+        padding-right: 0;
+    }
+
+    .overview-introduction p br {
+        display: none;
+    }
+
+    .expedition-stat:first-child {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .home-section-header {
+        margin-bottom: 40px;
+    }
+
+    .featured-editorial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+    .dispatch-primary {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 30px;
+        padding-right: 0;
+        padding-bottom: 35px;
+        border-right: 0;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .dispatch-primary .dispatch-content {
+        padding-top: 0;
+    }
+
+    .dispatch-primary .dispatch-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .dispatch-secondary {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+
+    .dispatch-secondary .dispatch-image-link {
+        width: 100%;
+    }
+
+    .dispatch-secondary .dispatch-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .dispatch-secondary .dispatch-title {
+        font-size: 1.25rem;
+    }
+
+    .dispatch-secondary .dispatch-description {
+        font-size: 0.85rem;
+    }
+
+    .territory-editorial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 25px;
+    }
+
+    .home-philosophy {
+        min-height: 640px;
+        padding-block: 85px;
+    }
+
+    .philosophy-copy {
+        max-width: 470px;
+    }
+
+    .philosophy-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(221, 226, 229, 0.99),
+                rgba(221, 226, 229, 0.95) 35%,
+                rgba(221, 226, 229, 0.70) 60%,
+                rgba(221, 226, 229, 0.10)
+            ),
+            linear-gradient(
+                180deg,
+                var(--glacier),
+                transparent 20%,
+                transparent 80%,
+                var(--fog)
+            );
+    }
+
+    .principles-grid {
+        gap: 25px;
+    }
+}
+
+
+/* ==================================================
+   SMALL TABLETS
+================================================== */
+
+@media (max-width: 768px) {
+
+    .home-section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .section-view-all {
+        margin-bottom: 0;
+    }
+
+    .home-hero {
+        min-height: 690px;
+    }
+
+    .hero-copy {
+        max-width: 570px;
+    }
+
+    .hero-description {
+        max-width: 480px;
+    }
+
+    .hero-coordinate-label {
+        display: none;
+    }
+
+    .dispatch-primary {
+        display: block;
+    }
+
+    .dispatch-primary .dispatch-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .dispatch-primary .dispatch-content {
+        padding-top: 25px;
+    }
+
+    .principles-heading {
+        margin-bottom: 40px;
+    }
+
+    .principles-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .principle {
+        display: grid;
+        grid-template-columns: 90px minmax(0, 1fr);
+        gap: 8px 25px;
+    }
+
+    .principle-top {
+        grid-row: span 2;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 15px;
+        margin-bottom: 0;
+    }
+
+    .principle h3 {
+        margin-bottom: 0;
+    }
+
+    .principle p {
+        max-width: 100%;
+    }
+}
+
+
+/* ==================================================
+   MOBILE DEVICES
+================================================== */
+
+@media (max-width: 600px) {
+
+    .home-hero {
+        min-height: 700px;
+        min-height: max(700px, 90svh);
+        padding-bottom: 90px;
+    }
+
+    .home-hero-content {
+        padding-block: 45px;
+    }
+
+    .home-hero-background img {
+        object-position: 65% center;
+    }
+
+    .home-hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(16, 33, 45, 0.85),
+                rgba(16, 33, 45, 0.45)
+            ),
+            linear-gradient(
+                180deg,
+                rgba(16, 33, 45, 0.40),
+                transparent 35%,
+                rgba(16, 33, 45, 0.30) 65%,
+                var(--slate-dark)
+            );
+    }
+
+    .hero-eyebrow {
+        gap: 10px;
+        margin-bottom: 25px;
+        font-size: 0.62rem;
+        letter-spacing: 0.12em;
+    }
+
+    .hero-eyebrow-marker {
+        width: 7px;
+        height: 7px;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(2.75rem, 10vw, 4.1rem);
+        letter-spacing: -0.055em;
+        line-height: 1.1;
+    }
+
+    .hero-description {
+        margin-top: 25px;
+        font-size: 0.95rem;
+        line-height: 1.85;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .hero-actions .button-primary,
+    .hero-actions .button-outline {
+        width: 100%;
+        max-width: 310px;
+        min-height: 52px;
+    }
+
+    .hero-bottom {
+        bottom: 27px;
+    }
+
+    .hero-scroll-link {
+        gap: 10px;
+        font-size: 0.58rem;
+    }
+
+    .hero-scroll-line {
+        width: 23px;
+    }
+
+    .expedition-overview-inner {
+        gap: 25px;
+        padding-block: 30px;
+    }
+
+    .overview-kicker {
+        font-size: 0.60rem;
+    }
+
+    .overview-introduction p {
+        font-size: 0.9rem;
+    }
+
+    .expedition-stat {
+        gap: 8px;
+        padding-inline: 12px;
+    }
+
+    .expedition-stat dd {
+        font-size: 2rem;
+    }
+
+    .expedition-stat dd.stat-text {
+        font-size: clamp(1.05rem, 4.5vw, 1.45rem);
+    }
+
+    .expedition-stat dt {
+        font-size: 0.65rem;
+    }
+
+    .home-section-header {
+        margin-bottom: 30px;
+    }
+
+    .featured-editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .dispatch-primary {
+        grid-column: auto;
+        padding-bottom: 30px;
+    }
+
+    .dispatch-primary .dispatch-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .dispatch-title {
+        font-size: 1.5rem;
+    }
+
+    .dispatch-description {
+        font-size: 0.85rem;
+    }
+
+    .dispatch-secondary {
+        display: grid;
+        grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
+        gap: 16px;
+        padding-bottom: 25px;
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .dispatch-secondary .dispatch-image {
+        aspect-ratio: 4 / 5;
+    }
+
+    .dispatch-secondary .dispatch-title {
+        font-size: 1rem;
+    }
+
+    .dispatch-secondary .dispatch-description {
+        font-size: 0.75rem;
+    }
+
+    .dispatch-secondary .dispatch-category {
+        font-size: 0.55rem;
+    }
+
+    .territory-editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .territory-image {
+        aspect-ratio: 2 / 1;
+    }
+
+    .territory-content {
+        padding-top: 18px;
+    }
+
+    .territory-content-heading h3 {
+        font-size: 1.3rem;
+    }
+
+    .territory-bottom-note {
+        gap: 12px;
+        margin-top: 40px;
+        font-size: 0.68rem;
+    }
+
+    .territory-note-line {
+        width: 25px;
+    }
+
+    .home-philosophy {
+        min-height: auto;
+        padding-top: 75px;
+        padding-bottom: 260px;
+    }
+
+    .philosophy-landscape {
+        top: auto;
+        height: 340px;
+    }
+
+    .philosophy-landscape img {
+        object-position: 65% bottom;
+    }
+
+    .philosophy-overlay {
+        background:
+            linear-gradient(
+                180deg,
+                var(--glacier) 0%,
+                var(--glacier) calc(100% - 340px),
+                rgba(221, 226, 229, 0.65) calc(100% - 240px),
+                transparent calc(100% - 110px),
+                var(--fog) 100%
+            );
+    }
+
+    .philosophy-copy {
+        max-width: 100%;
+    }
+
+    .philosophy-copy .section-heading {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .philosophy-lead {
+        margin-top: 22px;
+    }
+
+    .philosophy-description {
+        font-size: 0.85rem;
+    }
+
+    .philosophy-signature {
+        margin-top: 25px;
+    }
+
+    .principle {
+        grid-template-columns: 65px minmax(0, 1fr);
+        gap: 8px 18px;
+    }
+
+    .principle-top svg {
+        width: 42px;
+        height: 42px;
+    }
+
+    .principle-number {
+        font-size: 1.6rem;
+    }
+
+    .principle p {
+        font-size: 0.85rem;
+    }
+
+    .home-newsletter {
+        min-height: 500px;
+        padding-block: 75px 95px;
+    }
+
+    .newsletter-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .newsletter-content .section-heading {
+        font-size: clamp(2.2rem, 8vw, 3rem);
+    }
+
+    .newsletter-description {
+        font-size: 0.9rem;
+    }
+
+    .newsletter-actions {
+        width: 100%;
+    }
+
+    .newsletter-actions .button-primary {
+        width: 100%;
+        max-width: 340px;
+        padding-inline: 16px;
+        font-size: 0.8rem;
+    }
+}
+
+
+/* ==================================================
+   VERY SMALL MOBILE DEVICES
+================================================== */
+
+@media (max-width: 360px) {
+
+    .home-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-eyebrow {
+        font-size: 0.55rem;
+    }
+
+    .dispatch-secondary {
+        grid-template-columns: 1fr;
+    }
+
+    .dispatch-secondary .dispatch-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .expedition-stat {
+        padding-inline: 9px;
+    }
+
+    .expedition-stat dt {
+        font-size: 0.60rem;
+    }
+}
+
+
+/* ==================================================
+   REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-page.reveal-enabled .home-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .dispatch-image-link:hover img,
+    .territory-link:hover .territory-image img,
+    .territory-link:hover .territory-image-arrow,
+    .hero-scroll-link:hover svg {
+        transform: none;
+    }
+}
+
+
+/* ==================================================
+   END OF HOMEPAGE STYLESHEET
+================================================== */

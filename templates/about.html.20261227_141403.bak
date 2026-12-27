@@ -1,0 +1,374 @@
+{% extends "base.html" %}
+
+{% block title %}About | M2Analytics{% endblock %}
+
+{% block description %}
+Meet the people and ideas behind M2Analytics. An independent technical publication exploring AI, data, infrastructure and software engineering.
+{% endblock %}
+
+{% block body_class %}about-page{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- =========================================
+     01. ABOUT HERO
+========================================= -->
+
+<section class="about-hero">
+
+    <div class="about-hero-image">
+        <img
+            src="{{ url_for('static', filename='images/heroes/about-hero.webp') }}"
+            alt="Alpine mountain landscape"
+            fetchpriority="high">
+    </div>
+
+    <div class="about-hero-overlay"></div>
+
+    <div class="container about-hero-content">
+
+        <span class="section-kicker">BEHIND THE EXPEDITION</span>
+
+        <h1>
+            Two explorers.<br>
+            One curiosity.
+        </h1>
+
+        <p>
+            Understanding technology takes more than
+            knowing the tools. It takes curiosity,
+            research and a willingness to explore
+            what happens beneath the surface.
+        </p>
+
+        <a href="#our-story" class="button-primary">
+            Discover our story
+            <span aria-hidden="true">&rarr;</span>
+        </a>
+
+    </div>
+
+    <div class="about-hero-caption">
+        <span>M2ANALYTICS / ABOUT</span>
+        <span>THE JOURNEY BEHIND THE JOURNAL</span>
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     02. OUR STORY
+========================================= -->
+
+<section class="about-story section-spacing" id="our-story">
+
+    <div class="container">
+
+        <div class="about-story-grid">
+
+            <div class="about-story-heading">
+
+                <span class="section-kicker">
+                    THE ORIGIN
+                </span>
+
+                <h2 class="section-heading">
+                    It started with<br>
+                    better questions.
+                </h2>
+
+            </div>
+
+            <div class="about-story-copy">
+
+                <p class="about-lead">
+                    M2Analytics was built around a simple
+                    idea: technical knowledge becomes
+                    more valuable when it is understood
+                    and shared.
+                </p>
+
+                <p>
+                    Modern technology moves quickly.
+                    New models, frameworks, architectures
+                    and engineering practices appear
+                    constantly. Keeping up with them
+                    requires more than reading headlines
+                    or following tutorials.
+                </p>
+
+                <p>
+                    We wanted to explore how these systems
+                    actually work, understand the decisions
+                    behind them and explain what matters
+                    through practical technical writing.
+                </p>
+
+                <p>
+                    That idea became M2Analytics:
+                    an independent publication focused
+                    on the technology, engineering and
+                    decisions shaping modern systems.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     03. OUR EXPLORERS
+========================================= -->
+
+<section class="about-explorers section-spacing">
+
+    <div class="container">
+
+        <div class="about-section-heading">
+
+            <span class="section-kicker">
+                THE PEOPLE BEHIND THE JOURNAL
+            </span>
+
+            <h2 class="section-heading">
+                Every expedition needs explorers.
+            </h2>
+
+            <p>
+                Different perspectives, shared curiosity
+                and a common interest in understanding
+                the systems behind technology.
+            </p>
+
+        </div>
+
+        <div class="about-explorers-grid">
+
+            <article class="explorer-card">
+
+                <div class="explorer-image explorer-image-one">
+                    <img
+                        src="{{ url_for('static', filename='images/landscapes/explorers.webp') }}"
+                        alt="Alpine mountain landscape"
+                        loading="lazy">
+                </div>
+
+                <div class="explorer-content">
+
+                    <span class="explorer-number">
+                        EXPLORER / 01
+                    </span>
+
+                    <h3>Mahimna Darji</h3>
+
+                    <p class="explorer-role">
+                        Data Science & Engineering
+                    </p>
+
+                    <p>
+                        Exploring data science, artificial
+                        intelligence and the engineering
+                        decisions that turn technical ideas
+                        into working systems.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="explorer-card">
+
+                <div class="explorer-image explorer-image-two">
+                    <img
+                        src="{{ url_for('static', filename='images/territories/ai-infrastructure.webp') }}"
+                        alt="Mountain-inspired technical landscape"
+                        loading="lazy">
+                </div>
+
+                <div class="explorer-content">
+
+                    <span class="explorer-number">
+                        EXPLORER / 02
+                    </span>
+
+                    <h3>Hema Manasi Potnuru</h3>
+
+                    <p class="explorer-role">
+                        AI & Software Engineering
+                    </p>
+
+                    <p>
+                        Exploring generative AI, software
+                        engineering and the practical
+                        challenges involved in building
+                        intelligent systems.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     04. OUR JOURNEY
+========================================= -->
+
+
+
+
+<!-- =========================================
+     05. OUR PRINCIPLES
+========================================= -->
+
+<section class="about-principles section-spacing">
+
+    <div class="container">
+
+        <div class="about-section-heading">
+
+            <span class="section-kicker">
+                OUR COMPASS
+            </span>
+
+            <h2 class="section-heading">
+                What guides the expedition.
+            </h2>
+
+            <p>
+                The principles behind what we research,
+                write and choose to share.
+            </p>
+
+        </div>
+
+        <div class="about-principles-grid">
+
+            <article class="about-principle">
+
+                <span class="about-principle-number">
+                    01
+                </span>
+
+                <h3>Depth over noise.</h3>
+
+                <p>
+                    Go beyond headlines. Understand
+                    the concepts, trade-offs and
+                    engineering decisions that matter.
+                </p>
+
+            </article>
+
+
+            <article class="about-principle">
+
+                <span class="about-principle-number">
+                    02
+                </span>
+
+                <h3>Curiosity over comfort.</h3>
+
+                <p>
+                    Explore unfamiliar ideas, question
+                    assumptions and keep learning
+                    beyond established boundaries.
+                </p>
+
+            </article>
+
+
+            <article class="about-principle">
+
+                <span class="about-principle-number">
+                    03
+                </span>
+
+                <h3>Knowledge worth sharing.</h3>
+
+                <p>
+                    Make difficult technical ideas
+                    understandable without losing
+                    the details that make them useful.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     06. CLOSING SECTION
+========================================= -->
+
+<section class="about-closing">
+
+    <div class="about-closing-image">
+
+        <img
+            src="{{ url_for('static', filename='images/landscapes/light-panorama.webp') }}"
+            alt=""
+            loading="lazy">
+
+    </div>
+
+    <div class="about-closing-overlay"></div>
+
+    <div class="container about-closing-content">
+
+        <span class="section-kicker">
+            THE NEXT EXPEDITION
+        </span>
+
+        <h2>
+            There is always<br>
+            more to explore.
+        </h2>
+
+        <p>
+            Start with a question. Follow an idea.
+            Discover something worth understanding.
+        </p>
+
+        <div class="about-closing-actions">
+
+            <a href="{{ url_for('insights') }}"
+               class="button-primary">
+                Explore the journal
+                <span aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="{{ url_for('contact') }}"
+               class="button-secondary">
+                Get in touch
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/about.js') }}" defer></script>
+{% endblock %}

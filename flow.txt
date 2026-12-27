@@ -1,0 +1,25 @@
+M2Analytics/
+│
+├── app.py
+│
+├── templates/
+│   ├── index.html
+│   ├── insights.html
+│   ├── article.html
+│   ├── topics.html
+│   └── about.html
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   │
+│   ├── js/
+│   │   └── script.js
+│   │
+│   └── images/
+│       ├── hero/
+│       ├── blogs/
+│       └── general/
+│
+└── data/
+    └── blogs.json

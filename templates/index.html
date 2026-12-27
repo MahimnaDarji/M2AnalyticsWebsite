@@ -1,0 +1,896 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+M2Analytics | Notes from the Hard Parts
+{% endblock %}
+
+
+{% block description %}
+M2Analytics is an independent technical publication exploring
+artificial intelligence, data engineering, software engineering
+and the systems shaping modern technology.
+{% endblock %}
+
+
+{% block body_class %}home-page{% endblock %}
+
+
+{% block styles %}
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/home.css') }}">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+<!-- ==================================================
+     SECTION 01
+     HOMEPAGE HERO
+================================================== -->
+
+<section class="home-hero"
+         id="home-hero"
+         aria-labelledby="hero-heading">
+
+    <div class="home-hero-background"
+         aria-hidden="true">
+
+        <img
+            src="{{ url_for('static', filename='images/heroes/home-hero.webp') }}"
+            alt=""
+            width="1774"
+            height="887"
+            fetchpriority="high"
+            decoding="async">
+
+    </div>
+
+    <div class="home-hero-overlay"
+         aria-hidden="true">
+    </div>
+
+    <div class="home-hero-content container">
+
+        <div class="hero-copy">
+
+            <div class="hero-eyebrow">
+
+                <span class="hero-eyebrow-marker"></span>
+
+                AN INDEPENDENT TECHNICAL PUBLICATION
+
+            </div>
+
+            <h1 id="hero-heading">
+
+                Notes from<br>
+
+                the <span>hard parts.</span>
+
+            </h1>
+
+            <p class="hero-description">
+
+                Exploring artificial intelligence, data,
+                engineering and the systems shaping modern
+                technology. One deeply researched article
+                at a time.
+
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="{{ url_for('insights') }}"
+                   class="button-primary">
+
+                    Explore insights
+
+                    <span aria-hidden="true">&rarr;</span>
+
+                </a>
+
+                <a href="{{ url_for('topics') }}"
+                   class="button-outline">
+
+                    Discover territories
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom container">
+
+        <a href="#expedition-overview"
+           class="hero-scroll-link">
+
+            <span class="hero-scroll-line"></span>
+
+            <span>SCROLL TO EXPLORE</span>
+
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 aria-hidden="true">
+
+                <path d="M12 4 V20 M6 14 L12 20 L18 14"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"/>
+
+            </svg>
+
+        </a>
+
+        <div class="hero-coordinate-label">
+
+            <span class="hero-coordinate-marker"></span>
+
+            <div>
+
+                <span>THE EXPEDITION</span>
+
+                <p>Beyond the familiar.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     SECTION 02
+     EXPEDITION OVERVIEW
+================================================== -->
+
+<section class="expedition-overview"
+         id="expedition-overview"
+         aria-label="Publication overview">
+
+    <div class="container expedition-overview-inner">
+
+        <div class="overview-introduction">
+
+            <span class="overview-kicker">
+                THE EXPEDITION SO FAR
+            </span>
+
+            <p>
+
+                Built on curiosity.<br>
+
+                Driven by understanding.
+
+            </p>
+
+        </div>
+
+        <dl class="expedition-statistics">
+
+            <div class="expedition-stat">
+
+                <dt>Technical territories</dt>
+
+                <dd>{{ territories | length }}</dd>
+
+            </div>
+
+            <div class="expedition-stat">
+
+                <dt>Independent explorers</dt>
+
+                <dd>02</dd>
+
+            </div>
+
+            <div class="expedition-stat">
+
+                <dt>Publishing frequency</dt>
+
+                <dd class="stat-text">Weekly</dd>
+
+            </div>
+
+        </dl>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     SECTION 03
+     FEATURED DISPATCHES
+================================================== -->
+
+<section class="featured-dispatches section-spacing"
+         id="featured-dispatches"
+         aria-labelledby="featured-heading">
+
+    <div class="container">
+
+        <div class="home-section-header">
+
+            <div class="home-section-heading">
+
+                <span class="section-kicker">
+                    THE EXPEDITION JOURNAL
+                </span>
+
+                <h2 class="section-heading"
+                    id="featured-heading">
+
+                    Featured dispatches.
+
+                </h2>
+
+                <p class="section-description">
+
+                    Selected explorations into the technologies,
+                    architectures and ideas worth understanding
+                    beyond the surface.
+
+                </p>
+
+            </div>
+
+            <a href="{{ url_for('insights') }}"
+               class="text-link section-view-all">
+
+                View all dispatches
+
+                <span aria-hidden="true">&rarr;</span>
+
+            </a>
+
+        </div>
+
+
+        <!-- Featured Article Data -->
+
+        {% set featured_articles = featured_blogs
+    | selectattr('featured')
+    | sort(attribute='featured_order')
+    | list %}
+
+
+        <div class="featured-editorial-grid">
+
+            {% for article in featured_articles %}
+
+                <article class="dispatch-article{% if loop.first %} dispatch-primary{% else %} dispatch-secondary{% endif %}">
+
+                    <a href="{{ article.url }}"
+                       class="dispatch-image-link"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       tabindex="-1"
+                       aria-hidden="true">
+
+                        <div class="dispatch-image">
+
+                            <img
+                                src="{{ url_for('static', filename=article.image or article.fallback_image) }}"
+                                alt=""
+                                width="768"
+                                height="341"
+                                loading="lazy"
+                                decoding="async">
+
+                            <div class="dispatch-image-overlay"></div>
+
+                            <span class="dispatch-number">
+
+                                DISPATCH {{ '%02d' | format(loop.index) }}
+
+                            </span>
+
+                            {% if loop.first %}
+
+                                <span class="dispatch-featured-label">
+
+                                    <span></span>
+
+                                    FEATURED
+
+                                </span>
+
+                            {% endif %}
+
+                        </div>
+
+                    </a>
+
+                    <div class="dispatch-content">
+
+                        <div class="dispatch-category">
+
+                            <span class="dispatch-category-marker"></span>
+
+                            {{ article.category }}
+
+                        </div>
+
+                        <h3 class="dispatch-title">
+
+                            <a href="{{ article.url }}"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                {{ article.title }}
+
+                            </a>
+
+                        </h3>
+
+                        <p class="dispatch-description">
+
+                            {{ article.description }}
+
+                        </p>
+
+                        <a href="{{ article.url }}"
+                           class="dispatch-read-link"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Read {{ article.title }} on Medium">
+
+                            Read dispatch
+
+                            <span aria-hidden="true">&nearr;</span>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     SECTION 04
+     TECHNICAL TERRITORIES
+================================================== -->
+
+<section class="home-territories section-spacing"
+         id="technical-territories"
+         aria-labelledby="territories-heading">
+
+    <div class="territory-atmosphere"
+         aria-hidden="true">
+    </div>
+
+    <div class="container">
+
+        <div class="home-section-header">
+
+            <div class="home-section-heading">
+
+                <span class="section-kicker">
+                    CHOOSE YOUR TERRAIN
+                </span>
+
+                <h2 class="section-heading"
+                    id="territories-heading">
+
+                    Six territories.<br>
+
+                    Endless exploration.
+
+                </h2>
+
+                <p class="section-description">
+
+                    Technology is not a single mountain.
+                    It is a landscape of interconnected systems,
+                    ideas and challenges. Explore the territory
+                    that interests you.
+
+                </p>
+
+            </div>
+
+            <a href="{{ url_for('topics') }}"
+               class="text-link section-view-all">
+
+                Explore the terrain
+
+                <span aria-hidden="true">&rarr;</span>
+
+            </a>
+
+        </div>
+
+
+        <div class="territory-editorial-grid">
+
+            {% for slug, territory in territories.items() %}
+
+                <article class="home-territory">
+
+                    <a href="{{ url_for('territory', slug=slug) }}"
+                       class="territory-link">
+
+                        <div class="territory-image">
+
+                            <img
+                                src="{{ url_for('static', filename='images/territories/' ~ territory.image) }}"
+                                alt=""
+                                width="768"
+                                height="341"
+                                loading="lazy"
+                                decoding="async">
+
+                            <div class="territory-image-overlay"></div>
+
+                            <span class="territory-index">
+
+                                {{ "%02d" | format(loop.index) }}
+
+                            </span>
+
+                            <svg class="territory-image-arrow"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 aria-hidden="true">
+
+                                <path d="M5 19 L19 5 M5 5 H19 V19"
+                                      stroke="currentColor"
+                                      stroke-width="1.5"
+                                      stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+
+                            </svg>
+
+                        </div>
+
+                        <div class="territory-content">
+
+                            <div class="territory-content-heading">
+
+                                <h3>{{ territory.name }}</h3>
+
+                            </div>
+
+                            <p>{{ territory.description }}</p>
+
+                            <span class="territory-explore-label">
+
+                                Explore territory
+
+                                <span aria-hidden="true">&rarr;</span>
+
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+        <div class="territory-bottom-note">
+
+            <span class="territory-note-line"></span>
+
+            <span>
+
+                Different territories. One shared curiosity.
+
+            </span>
+
+            <span class="territory-note-line"></span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     SECTION 05
+     OUR PHILOSOPHY
+================================================== -->
+
+<section class="home-philosophy"
+         id="our-philosophy"
+         aria-labelledby="philosophy-heading">
+
+    <div class="philosophy-landscape"
+         aria-hidden="true">
+
+        <img
+            src="{{ url_for('static', filename='images/landscapes/explorers.webp') }}"
+            alt=""
+            width="1254"
+            height="418"
+            loading="lazy"
+            decoding="async">
+
+    </div>
+
+    <div class="philosophy-overlay"
+         aria-hidden="true">
+    </div>
+
+    <div class="container philosophy-container">
+
+        <div class="philosophy-copy">
+
+            <span class="section-kicker">
+                BEHIND THE EXPEDITION
+            </span>
+
+            <h2 class="section-heading"
+                id="philosophy-heading">
+
+                The hard parts<br>
+
+                are worth exploring.
+
+            </h2>
+
+            <p class="philosophy-lead">
+
+                We believe that understanding technology
+                means going beyond knowing how to use it.
+
+            </p>
+
+            <p class="philosophy-description">
+
+                M2Analytics was founded by two engineers
+                with a shared curiosity about how systems
+                work, why they behave the way they do and
+                what happens beneath their abstractions.
+
+            </p>
+
+            <p class="philosophy-description">
+
+                Our writing explores those questions through
+                research, practical examples and thoughtful
+                technical explanations.
+
+            </p>
+
+            <a href="{{ url_for('about') }}"
+               class="button-secondary">
+
+                Meet the explorers
+
+                <span aria-hidden="true">&rarr;</span>
+
+            </a>
+
+            <div class="philosophy-signature">
+
+                <span class="philosophy-signature-line"></span>
+
+                <div>
+
+                    <strong>Mahimna &amp; Manasi</strong>
+
+                    <span>Founders, M2Analytics</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     SECTION 06
+     PUBLICATION PRINCIPLES
+================================================== -->
+
+<section class="home-principles section-spacing"
+         id="publication-principles"
+         aria-labelledby="principles-heading">
+
+    <div class="container">
+
+        <div class="principles-heading">
+
+            <span class="section-kicker">
+                OUR EXPEDITION PRINCIPLES
+            </span>
+
+            <h2 class="section-heading"
+                id="principles-heading">
+
+                Understanding over shortcuts.
+
+            </h2>
+
+        </div>
+
+        <div class="principles-grid">
+
+
+            <!-- Principle 01 -->
+
+            <article class="principle">
+
+                <div class="principle-top">
+
+                    <span class="principle-number">01</span>
+
+                    <svg viewBox="0 0 64 64"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <circle cx="28"
+                                cy="28"
+                                r="18"
+                                stroke="currentColor"
+                                stroke-width="1.6"/>
+
+                        <path d="M41 41 L56 56"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"/>
+
+                        <path d="M19 29 L25 35 L37 21"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                    </svg>
+
+                </div>
+
+                <h3>Research before writing.</h3>
+
+                <p>
+
+                    Explore the underlying concepts,
+                    documentation and technical decisions
+                    before attempting to explain them.
+
+                </p>
+
+            </article>
+
+
+            <!-- Principle 02 -->
+
+            <article class="principle">
+
+                <div class="principle-top">
+
+                    <span class="principle-number">02</span>
+
+                    <svg viewBox="0 0 64 64"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <path d="M5 51 L22 19 L35 42 L47 9 L59 51"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                        <path d="M16 31 L22 19 L29 31"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linejoin="round"/>
+
+                        <path d="M41 25 L47 9 L53 25"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linejoin="round"/>
+
+                    </svg>
+
+                </div>
+
+                <h3>Depth without complexity.</h3>
+
+                <p>
+
+                    Explain difficult technical ideas clearly
+                    without removing the details that make
+                    them important.
+
+                </p>
+
+            </article>
+
+
+            <!-- Principle 03 -->
+
+            <article class="principle">
+
+                <div class="principle-top">
+
+                    <span class="principle-number">03</span>
+
+                    <svg viewBox="0 0 64 64"
+                         fill="none"
+                         aria-hidden="true">
+
+                        <circle cx="32"
+                                cy="32"
+                                r="25"
+                                stroke="currentColor"
+                                stroke-width="1.6"/>
+
+                        <path d="M42 22 L35 35 L22 42 L29 29 Z"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linejoin="round"/>
+
+                        <path d="M32 7 V13 M32 51 V57 M7 32 H13 M51 32 H57"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+                </div>
+
+                <h3>Curiosity without boundaries.</h3>
+
+                <p>
+
+                    Connect ideas across AI, data,
+                    infrastructure and engineering rather
+                    than exploring each field in isolation.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     SECTION 07
+     NEWSLETTER AND BASE CAMP
+================================================== -->
+
+<section class="home-newsletter"
+         id="newsletter"
+         aria-labelledby="newsletter-heading">
+
+    <div class="newsletter-landscape"
+         aria-hidden="true">
+
+        <img
+            src="{{ url_for('static', filename='images/landscapes/light-panorama.webp') }}"
+            alt=""
+            width="1254"
+            height="418"
+            loading="lazy"
+            decoding="async">
+
+    </div>
+
+    <div class="newsletter-atmosphere"
+         aria-hidden="true">
+    </div>
+
+    <div class="container newsletter-container">
+
+        <div class="newsletter-content">
+
+            <div class="newsletter-icon"
+                 aria-hidden="true">
+
+                <svg viewBox="0 0 64 64"
+                     fill="none">
+
+                    <path d="M7 51 L32 12 L57 51 Z"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linejoin="round"/>
+
+                    <path d="M32 12 V51 M22 51 L32 33 L42 51"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linejoin="round"/>
+
+                    <path d="M32 12 V5 H45 L41 9 H32"
+                          stroke="#D66B35"
+                          stroke-width="1.6"
+                          stroke-linejoin="round"/>
+
+                </svg>
+
+            </div>
+
+            <span class="section-kicker">
+                THE BASE CAMP
+            </span>
+
+            <h2 class="section-heading"
+                id="newsletter-heading">
+
+                Join the expedition.
+
+            </h2>
+
+            <p class="newsletter-description">
+
+                One new technical article each week.
+                Explore AI, data, engineering and the
+                systems shaping modern technology
+                alongside us.
+
+            </p>
+
+            <div class="newsletter-actions">
+
+                <a href="https://medium.com/@m2analytics1117"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button-primary">
+
+                    Follow M2Analytics on Medium
+
+                    <span aria-hidden="true">&nearr;</span>
+
+                </a>
+
+            </div>
+
+            <p class="newsletter-note">
+
+                One article a week. No noise.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}
+
+
+<!-- ==================================================
+     PAGE SPECIFIC JAVASCRIPT
+================================================== -->
+
+{% block scripts %}
+
+<script
+    src="{{ url_for('static', filename='js/home.js') }}"
+    defer>
+</script>
+
+{% endblock %}
